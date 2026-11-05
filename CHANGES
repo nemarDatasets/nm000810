@@ -1,0 +1,9 @@
+1.0.1
+  - sourcedata/ added: the original release files exactly as downloaded (2 files, 454,213,960 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot 7c18783a3b, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - code/qc/ added: unit check OK (events outside the recording: 4 after end, 0 before start); channel layout CONSISTENT, 7 outlier recordings.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Name changed to "NIRS and EEG during hand movements and stimulation in healthy adults" (was "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror").
+
+1.0.0
+  - Initial private NEMAR copy.

@@ -1,0 +1,3 @@
+REVIEW FIX resolved and re-gated (coordinator lane 8, 2026-11-05T09:36:47Z)
+review: R6/reviews/nitrc_1748.md
+verify: R6/reviews/verify/nitrc_1748.md (VERIFY: RESOLVED, all P0/P1) on 7c18783a3b; GATE_OK; loadcheck LOAD_OK

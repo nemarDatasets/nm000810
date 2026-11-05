@@ -1,4 +1,4 @@
-# Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror
+# NIRS and EEG during hand movements and stimulation in healthy adults
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -52,3 +52,9 @@ NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand move
 - motion_marker values are MATLAB (1-based) sample indices; onset = fNIRS.time at index-1, relative to the first sample (checked against the simultaneous EEG.motion_marker times).
 - fNIRS.evt_sample (trigger sample list), the EEG struct (21 ch, 250 Hz) and the accelerometer (fNIRS.acc) are not converted; signal unit not stated -> n/a.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/other_nitrc_1748/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK (events outside the recording: 4 after end, 0 before start); channel layout CONSISTENT, 7 outlier recordings.

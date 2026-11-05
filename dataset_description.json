@@ -1,5 +1,5 @@
 {
-  "Name": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
+  "Name": "NIRS and EEG during hand movements and stimulation in healthy adults",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "unknown",

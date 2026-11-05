@@ -1,0 +1,2452 @@
+{
+ "id": "nitrc_1748",
+ "n_files": 87,
+ "checked": 87,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.994358029875084,
+   "n_times": 1370,
+   "sidecar_sfreq": 4.99436,
+   "sfreq_match": true,
+   "events_tsv": 105,
+   "annotations": 105,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.024690026624071482
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.004107764035165,
+   "n_times": 1210,
+   "sidecar_sfreq": 5.00411,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.024997557676692463
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9989204322907685,
+   "n_times": 2110,
+   "sidecar_sfreq": 4.99892,
+   "sfreq_match": true,
+   "events_tsv": 120,
+   "annotations": 120,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02512956906604269
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 6.00367350521133,
+   "n_times": 1866,
+   "sidecar_sfreq": 6.00367,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.029977355841292436
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 6.00033253505433,
+   "n_times": 2028,
+   "sidecar_sfreq": 6.00033,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.029931138883905604
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 6.002278774342162,
+   "n_times": 2772,
+   "sidecar_sfreq": 6.00228,
+   "sfreq_match": true,
+   "events_tsv": 126,
+   "annotations": 126,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.030837152814561695
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.996295488495627,
+   "n_times": 1035,
+   "sidecar_sfreq": 4.9963,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.027814854520015274
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.004316752501739,
+   "n_times": 1405,
+   "sidecar_sfreq": 5.00432,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.028369315714901387
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.997710546791409,
+   "n_times": 2740,
+   "sidecar_sfreq": 4.99771,
+   "sfreq_match": true,
+   "events_tsv": 126,
+   "annotations": 126,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.028913601564825954
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.005479558279165,
+   "n_times": 1315,
+   "sidecar_sfreq": 5.00548,
+   "sfreq_match": true,
+   "events_tsv": 105,
+   "annotations": 105,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021532673668262888
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.990285552453823,
+   "n_times": 1265,
+   "sidecar_sfreq": 4.99029,
+   "sfreq_match": true,
+   "events_tsv": 105,
+   "annotations": 105,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02189461437486115
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.996575892735047,
+   "n_times": 2240,
+   "sidecar_sfreq": 4.99658,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02197957765349066
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.987232308570442,
+   "n_times": 1305,
+   "sidecar_sfreq": 4.98723,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03384514680760745
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.0032995020274,
+   "n_times": 1295,
+   "sidecar_sfreq": 5.0033,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03206672182279533
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9973484193965945,
+   "n_times": 1965,
+   "sidecar_sfreq": 4.99735,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0345256951070156
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9928300259255725,
+   "n_times": 1230,
+   "sidecar_sfreq": 4.99283,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04198936262066929
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.994999297586465,
+   "n_times": 1440,
+   "sidecar_sfreq": 4.995,
+   "sfreq_match": true,
+   "events_tsv": 115,
+   "annotations": 115,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.041101203820784735
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.995162440917029,
+   "n_times": 2130,
+   "sidecar_sfreq": 4.99516,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.041881643111602376
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 6.004980112829814,
+   "n_times": 1686,
+   "sidecar_sfreq": 6.00498,
+   "sfreq_match": true,
+   "events_tsv": 130,
+   "annotations": 130,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02025722686809129
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.989326042407672,
+   "n_times": 1175,
+   "sidecar_sfreq": 4.98933,
+   "sfreq_match": true,
+   "events_tsv": 105,
+   "annotations": 105,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020426894013322813
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9947359288364455,
+   "n_times": 2075,
+   "sidecar_sfreq": 4.99474,
+   "sfreq_match": true,
+   "events_tsv": 120,
+   "annotations": 120,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02055889607984522
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.989585545981971,
+   "n_times": 1325,
+   "sidecar_sfreq": 4.98959,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022151437875186655
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.986367890452868,
+   "n_times": 1235,
+   "sidecar_sfreq": 4.98637,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022568659687778228
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.001238699749123,
+   "n_times": 1930,
+   "sidecar_sfreq": 5.00124,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022900681730390598
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.989349461235665,
+   "n_times": 1335,
+   "sidecar_sfreq": 4.98935,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02181059529197988
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9877919967157665,
+   "n_times": 1325,
+   "sidecar_sfreq": 4.98779,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021915139735908327
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.997550329805641,
+   "n_times": 1950,
+   "sidecar_sfreq": 4.99755,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02198598816601409
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.99550903113142,
+   "n_times": 1200,
+   "sidecar_sfreq": 4.99551,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02140563720313743
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.99533383679138,
+   "n_times": 1280,
+   "sidecar_sfreq": 4.99533,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021870959105322954
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.994413520494541,
+   "n_times": 1885,
+   "sidecar_sfreq": 4.99441,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021987398502462417
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.98824538590797,
+   "n_times": 1180,
+   "sidecar_sfreq": 4.98825,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10505607224816266
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.993338072394432,
+   "n_times": 1230,
+   "sidecar_sfreq": 4.99334,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10105941726634365
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9950922072691215,
+   "n_times": 1940,
+   "sidecar_sfreq": 4.99509,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13687282781486754
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.003732220317006,
+   "n_times": 1190,
+   "sidecar_sfreq": 5.00373,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02137570045307189
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.003778944603286,
+   "n_times": 1170,
+   "sidecar_sfreq": 5.00378,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02143718212844458
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.000311991919804,
+   "n_times": 1925,
+   "sidecar_sfreq": 5.00031,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021477995737653702
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.999088970775296,
+   "n_times": 1506,
+   "sidecar_sfreq": 5.99909,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020679606319301325
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.992744248864584,
+   "n_times": 1506,
+   "sidecar_sfreq": 5.99274,
+   "sfreq_match": true,
+   "events_tsv": 100,
+   "annotations": 100,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020856205820203352
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 6.000491614489811,
+   "n_times": 2064,
+   "sidecar_sfreq": 6.00049,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021006655165526595
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.994003479407114,
+   "n_times": 1160,
+   "sidecar_sfreq": 4.994,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02106836581215279
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.985317061522303,
+   "n_times": 1180,
+   "sidecar_sfreq": 4.98532,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0217140030814214
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.992579626085548,
+   "n_times": 1835,
+   "sidecar_sfreq": 4.99258,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02217126259401319
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.999432235242449,
+   "n_times": 1140,
+   "sidecar_sfreq": 4.99943,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.031321410410911646
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.995728130208431,
+   "n_times": 1125,
+   "sidecar_sfreq": 4.99573,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.030598382345880505
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.0022591801340655,
+   "n_times": 1850,
+   "sidecar_sfreq": 5.00226,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03524596337444255
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.993223587863573,
+   "n_times": 1065,
+   "sidecar_sfreq": 4.99322,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.023093134562893233
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.98734205110834,
+   "n_times": 1135,
+   "sidecar_sfreq": 4.98734,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.023404446373535105
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.994092494719245,
+   "n_times": 1930,
+   "sidecar_sfreq": 4.99409,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02342683009620962
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 3.9921919380811963,
+   "n_times": 908,
+   "sidecar_sfreq": 3.99219,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021641814004501565
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.987336512358151,
+   "n_times": 1150,
+   "sidecar_sfreq": 4.98734,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02213300176808776
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.994747376479969,
+   "n_times": 1820,
+   "sidecar_sfreq": 4.99475,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022485832092165287
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.002411787783122,
+   "n_times": 1085,
+   "sidecar_sfreq": 5.00241,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08595892688654486
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9958935039924235,
+   "n_times": 1090,
+   "sidecar_sfreq": 4.99589,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07729419816838012
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.999903954836473,
+   "n_times": 1990,
+   "sidecar_sfreq": 4.9999,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0764271353373274
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.993860697614135,
+   "n_times": 1070,
+   "sidecar_sfreq": 4.99386,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022434644766109183
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.996098090578742,
+   "n_times": 1100,
+   "sidecar_sfreq": 4.9961,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022804960074020206
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.994073995936227,
+   "n_times": 1895,
+   "sidecar_sfreq": 4.99407,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02296319933811008
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9968744193302,
+   "n_times": 1260,
+   "sidecar_sfreq": 4.99687,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022633259338323365
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.99752836765535,
+   "n_times": 1340,
+   "sidecar_sfreq": 4.99753,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.023283428452010327
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9970356881121445,
+   "n_times": 2005,
+   "sidecar_sfreq": 4.99704,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0236912381131716
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.983569094590665,
+   "n_times": 990,
+   "sidecar_sfreq": 4.98357,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021837445311904916
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.995982968846269,
+   "n_times": 815,
+   "sidecar_sfreq": 4.99598,
+   "sfreq_match": true,
+   "events_tsv": 85,
+   "annotations": 85,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021852071290365527
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.995737300226411,
+   "n_times": 2185,
+   "sidecar_sfreq": 4.99574,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021908741418894623
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.005991135163223,
+   "n_times": 1030,
+   "sidecar_sfreq": 5.00599,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022965091416047325
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.994687678547618,
+   "n_times": 1040,
+   "sidecar_sfreq": 4.99469,
+   "sfreq_match": true,
+   "events_tsv": 105,
+   "annotations": 105,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.023571330889304944
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.003058155149425,
+   "n_times": 1850,
+   "sidecar_sfreq": 5.00306,
+   "sfreq_match": true,
+   "events_tsv": 108,
+   "annotations": 108,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02392343659996423
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.005248343188098,
+   "n_times": 1060,
+   "sidecar_sfreq": 5.00525,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03459232802963344
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.994492066006332,
+   "n_times": 1105,
+   "sidecar_sfreq": 4.99449,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03442962325700409
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9997642867144565,
+   "n_times": 2120,
+   "sidecar_sfreq": 4.99976,
+   "sfreq_match": true,
+   "events_tsv": 120,
+   "annotations": 120,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.034509961142651244
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.990098567730594,
+   "n_times": 1060,
+   "sidecar_sfreq": 4.9901,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021804572396456626
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.0036853482861225,
+   "n_times": 1065,
+   "sidecar_sfreq": 5.00369,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022337904524409112
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9997767016931665,
+   "n_times": 2030,
+   "sidecar_sfreq": 4.99978,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0226527989007757
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.998731175617653,
+   "n_times": 1155,
+   "sidecar_sfreq": 4.99873,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02464690853030272
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.991631551331715,
+   "n_times": 1155,
+   "sidecar_sfreq": 4.99163,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.024883620484007163
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.0014181392638974,
+   "n_times": 2025,
+   "sidecar_sfreq": 5.00142,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02497159820662911
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.0013761979890825,
+   "n_times": 1130,
+   "sidecar_sfreq": 5.00138,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0240271257371776
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-move_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.992613117964103,
+   "n_times": 1125,
+   "sidecar_sfreq": 4.99261,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02433482879923774
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-stim_acq-rh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.991315530457252,
+   "n_times": 2000,
+   "sidecar_sfreq": 4.99132,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.024565114372099718
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.987970764199788,
+   "n_times": 1090,
+   "sidecar_sfreq": 4.98797,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020525742804485037
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.004284172853988,
+   "n_times": 1065,
+   "sidecar_sfreq": 5.00428,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02080752955186256
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.992800113156054,
+   "n_times": 1940,
+   "sidecar_sfreq": 4.9928,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021135073528168194
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.993789686835131,
+   "n_times": 1115,
+   "sidecar_sfreq": 4.99379,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02212494319666225
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.99221804115059,
+   "n_times": 1135,
+   "sidecar_sfreq": 4.99222,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022476330546013043
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.9931321651073866,
+   "n_times": 1910,
+   "sidecar_sfreq": 4.99313,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022713777878954147
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-2h_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 5.002579440909978,
+   "n_times": 1020,
+   "sidecar_sfreq": 5.00258,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02704911578421554
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-move_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.986771443599118,
+   "n_times": 1020,
+   "sidecar_sfreq": 4.98677,
+   "sfreq_match": true,
+   "events_tsv": 95,
+   "annotations": 95,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02744493675442801
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-stim_acq-lh_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 4.996831722029317,
+   "n_times": 1840,
+   "sidecar_sfreq": 4.99683,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.027191723724894167
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 4872
+ },
+ "sfreqs": [
+  3.9921919380811963,
+  4.983569094590665,
+  4.985317061522303,
+  4.986367890452868,
+  4.986771443599118,
+  4.987232308570442,
+  4.987336512358151,
+  4.98734205110834,
+  4.9877919967157665,
+  4.987970764199788,
+  4.98824538590797,
+  4.989326042407672,
+  4.989349461235665,
+  4.989585545981971,
+  4.990098567730594,
+  4.990285552453823,
+  4.991315530457252,
+  4.991631551331715,
+  4.99221804115059,
+  4.992579626085548,
+  4.992613117964103,
+  4.992800113156054,
+  4.9928300259255725,
+  4.9931321651073866,
+  4.993223587863573,
+  4.993338072394432,
+  4.993789686835131,
+  4.993860697614135,
+  4.994003479407114,
+  4.994073995936227,
+  4.994092494719245,
+  4.994358029875084,
+  4.994413520494541,
+  4.994492066006332,
+  4.994687678547618,
+  4.9947359288364455,
+  4.994747376479969,
+  4.994999297586465,
+  4.9950922072691215,
+  4.995162440917029,
+  4.99533383679138,
+  4.99550903113142,
+  4.995728130208431,
+  4.995737300226411,
+  4.9958935039924235,
+  4.995982968846269,
+  4.996098090578742,
+  4.996295488495627,
+  4.996575892735047,
+  4.996831722029317,
+  4.9968744193302,
+  4.9970356881121445,
+  4.9973484193965945,
+  4.99752836765535,
+  4.997550329805641,
+  4.997710546791409,
+  4.998731175617653,
+  4.9989204322907685,
+  4.999432235242449,
+  4.9997642867144565,
+  4.9997767016931665,
+  4.999903954836473,
+  5.000311991919804,
+  5.001238699749123,
+  5.0013761979890825,
+  5.0014181392638974,
+  5.0022591801340655,
+  5.002411787783122,
+  5.002579440909978,
+  5.003058155149425,
+  5.0032995020274,
+  5.0036853482861225,
+  5.003732220317006,
+  5.003778944603286,
+  5.004107764035165,
+  5.004284172853988,
+  5.004316752501739,
+  5.005248343188098,
+  5.005479558279165,
+  5.005991135163223,
+  5.992744248864584,
+  5.999088970775296,
+  6.00033253505433,
+  6.000491614489811,
+  6.002278774342162,
+  6.00367350521133,
+  6.004980112829814
+ ],
+ "annotations_total": 8967,
+ "verdict": "LOAD_OK",
+ "seconds": 40.2
+}

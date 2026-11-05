@@ -1,0 +1,97 @@
+{
+ "reader": "arrays",
+ "census_why_regex": "fNIRS\\.wl1",
+ "include_regex": "data\\.zip!Subject\\d+_[A-Za-z0-9_]+\\.mat$",
+ "subject_regex": "Subject(\\d+)_",
+ "task_regex": "Subject\\d+_(?:[lr]h_)?(2h|move|stim)\\.mat$",
+ "acq_regex": "Subject\\d+_([lr]h)_",
+ "name": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
+ "arrays": {
+  "container": "mat",
+  "signals": [
+   {
+    "var": "fNIRS.wl1",
+    "kind": "raw:760"
+   },
+   {
+    "var": "fNIRS.wl2",
+    "kind": "raw:850"
+   }
+  ],
+  "time_var": "fNIRS.time",
+  "skip_if_zero_var": "fNIRS.samplerate",
+  "labels_var": "fNIRS.montage.chan_lab",
+  "events": [
+   {
+    "var": "fNIRS.motion_marker.start",
+    "mode": "samples",
+    "name": "start",
+    "index_base": 1,
+    "optional": true
+   },
+   {
+    "var": "fNIRS.motion_marker.fist",
+    "mode": "samples",
+    "name": "fist",
+    "index_base": 1,
+    "optional": true
+   },
+   {
+    "var": "fNIRS.motion_marker.palm",
+    "mode": "samples",
+    "name": "palm",
+    "index_base": 1,
+    "optional": true
+   },
+   {
+    "var": "fNIRS.motion_marker.table",
+    "mode": "samples",
+    "name": "table",
+    "index_base": 1,
+    "optional": true
+   },
+   {
+    "var": "fNIRS.motion_marker.end",
+    "mode": "samples",
+    "name": "end",
+    "index_base": 1,
+    "optional": true
+   },
+   {
+    "var": "fNIRS.motion_marker.sharp_start",
+    "mode": "samples",
+    "name": "sharp_start",
+    "index_base": 1,
+    "optional": true
+   },
+   {
+    "var": "fNIRS.motion_marker.sharp_end",
+    "mode": "samples",
+    "name": "sharp_end",
+    "index_base": 1,
+    "optional": true
+   },
+   {
+    "var": "fNIRS.motion_marker.soft_start",
+    "mode": "samples",
+    "name": "soft_start",
+    "index_base": 1,
+    "optional": true
+   },
+   {
+    "var": "fNIRS.motion_marker.soft_end",
+    "mode": "samples",
+    "name": "soft_end",
+    "index_base": 1,
+    "optional": true
+   }
+  ]
+ },
+ "table_note": "MATLAB struct fNIRS per file (data.zip!Subject<k>_<condition>.mat): wl1 / wl2 (time x 28 raw intensity), time vector fNIRS.time, fNIRS.samplerate (5-6 Hz, per file), montage.chan_lab (28 10-5 labels), motion_marker.<start,fist,palm,table,end> (2h/move) or <start,end,sharp_*,soft_*> (stim) sample indices. wl1 = 760 nm and wl2 = 850 nm from the release's Code.zip CalculateWlToHb_3.m: \"dpf1=6.2966; %DPF for 760 nm\", \"dpf2=5.23433; %DPF for 850 nm\"; ReadSegments.m requires 'wl1', 'wl2', 'samplerate', 'motion_marker' and validates samplerate positive.",
+ "known_gaps": [
+  "files without fNIRS (fNIRS.samplerate == 0; make_nirs_figures.m: \"if ~isfield(data, 'fNIRS') || data.fNIRS.samplerate == 0\" skips them; 'create_files also produces EEG-only files') are not converted (Subject4)",
+  "the channel -> source/detector pairing is not listed; the source has 2-D layout positions (montage src_pos/det_pos/chan_pos) and 10-5 labels (10 sources, 10 detectors, 28 channels) that are not converted: source/detector indices are the channel numbers 1-28",
+  "motion_marker values are MATLAB (1-based) sample indices; onset = fNIRS.time at index-1, relative to the first sample (checked against the simultaneous EEG.motion_marker times)",
+  "fNIRS.evt_sample (trigger sample list), the EEG struct (21 ch, 250 Hz) and the accelerometer (fNIRS.acc) are not converted; signal unit not stated -> n/a"
+ ]
+}

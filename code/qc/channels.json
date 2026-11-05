@@ -1,0 +1,111 @@
+{
+ "id": "nitrc_1748",
+ "qc_version": "qc-1",
+ "n_recordings": 87,
+ "n_read": 87,
+ "channels_per_recording": {
+  "56": 87
+ },
+ "n_subjects": 29,
+ "recordings_per_subject": {
+  "3": 29
+ },
+ "channels_per_subject_max": {
+  "56": 29
+ },
+ "sources_used": {
+  "28": 87
+ },
+ "detectors_used": {
+  "28": 87
+ },
+ "sd_pairs": {
+  "28": 87
+ },
+ "wavelengths": {
+  "760,850": 87
+ },
+ "channel_types_total": {
+  "raw": 4872
+ },
+ "channel_type_sets": {
+  "raw:56": 87
+ },
+ "short_pairs": {
+  "0": 87
+ },
+ "short_how": {
+  "3D distance < 15 mm": 87
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-12/nirs/sub-12_task-2h_nirs.snirf",
+   "subject": "12",
+   "why": [
+    "signal SD outlier (z=3.71)"
+   ]
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-move_acq-lh_nirs.snirf",
+   "subject": "12",
+   "why": [
+    "signal SD outlier (z=4.81)"
+   ]
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-stim_acq-lh_nirs.snirf",
+   "subject": "12",
+   "why": [
+    "signal SD outlier (z=4.63)"
+   ]
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-stim_acq-rh_nirs.snirf",
+   "subject": "16",
+   "why": [
+    "signal SD outlier (z=3.54)"
+   ]
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-2h_nirs.snirf",
+   "subject": "19",
+   "why": [
+    "signal SD outlier (z=3.95)"
+   ]
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-move_acq-rh_nirs.snirf",
+   "subject": "19",
+   "why": [
+    "signal SD outlier (z=3.81)"
+   ]
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-stim_acq-rh_nirs.snirf",
+   "subject": "19",
+   "why": [
+    "signal SD outlier (z=4.64)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 7,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 4872,
+  "pct_channels_flat_gt50": 0.287,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.287,
+  "sci_median_of_recordings": 0.301757,
+  "cardiac_frac_median_of_recordings": 0.139471,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "nitrc_1748",
+ "cid": ":nitrc:1748",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "7.06",
+ "participants": "30",
+ "format": "generic:mat",
+ "device": "unknown",
+ "licence": "unknown",
+ "size_gb": "0.45",
+ "n_files": "2",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/nitrc_1748",
+ "title": "NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror: Tool/Resource Fil"
+}

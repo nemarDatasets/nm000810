@@ -1,0 +1,45 @@
+{
+ "id": "nitrc_1748",
+ "cid": ":nitrc:1748",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 2090,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 1827,
+   "warning:JSON_KEY_RECOMMENDED": 262,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 87,
+  "ok": 87,
+  "data_exact": 87,
+  "n_times_ok": 87,
+  "time_equal": 87,
+  "mne_ok": 87
+ },
+ "events": {
+  "expected": 8967,
+  "tsv": 8967,
+  "src_stim_rows": 8967,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 414,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 414,
+ "bytes": 73936825,
+ "subjects": 29,
+ "hours": 7.062,
+ "verdict": "GATE_OK",
+ "reasons": []
+}
