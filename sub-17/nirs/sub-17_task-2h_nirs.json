@@ -1,0 +1,9 @@
+{
+  "TaskName": "2h",
+  "SamplingFrequency": 4.99322,
+  "NIRSChannelCount": 56,
+  "NIRSSourceOptodeCount": 28,
+  "NIRSDetectorOptodeCount": 28,
+  "RecordingDuration": 213.289,
+  "RecordingType": "continuous"
+}

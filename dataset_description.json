@@ -1,0 +1,26 @@
+{
+  "Name": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "unknown",
+  "Authors": [
+    "n/a"
+  ],
+  "ReferencesAndLinks": [
+    "https://www.nitrc.org/frs/?group_id=1748"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "7c18783a3b",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://www.nitrc.org/frs/?group_id=1748"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}

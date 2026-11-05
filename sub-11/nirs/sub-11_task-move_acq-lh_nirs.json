@@ -1,0 +1,9 @@
+{
+  "TaskName": "move",
+  "SamplingFrequency": 4.99533,
+  "NIRSChannelCount": 56,
+  "NIRSSourceOptodeCount": 28,
+  "NIRSDetectorOptodeCount": 28,
+  "RecordingDuration": 256.239,
+  "RecordingType": "continuous"
+}

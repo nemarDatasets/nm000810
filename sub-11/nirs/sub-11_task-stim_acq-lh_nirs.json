@@ -1,0 +1,9 @@
+{
+  "TaskName": "stim",
+  "SamplingFrequency": 4.99441,
+  "NIRSChannelCount": 56,
+  "NIRSSourceOptodeCount": 28,
+  "NIRSDetectorOptodeCount": 28,
+  "RecordingDuration": 377.422,
+  "RecordingType": "continuous"
+}

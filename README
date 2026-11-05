@@ -1,0 +1,54 @@
+# Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror: Tool/Resource Filelist # We are performing site maintenance. Some features may not not be available at this time. Below is a list of all files for Dataset of NIRS+EEG [...]
+
+## Source
+
+- Repository: other (:nitrc:1748)
+- URL: https://www.nitrc.org/frs/?group_id=1748
+- Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
+
+## Contents of this copy
+
+- Recordings converted: 87 of 87 selected (table files in the release); subjects: 29; total duration: 7.062 h.
+- fNIRS recording files found by the census, by format: {'table': 87}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 90, 'm': 13, 'asv': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): 2h, move, stim.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 4872}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 29 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- MATLAB struct fNIRS per file (data.zip!Subject<k>_<condition>.mat): wl1 / wl2 (time x 28 raw intensity), time vector fNIRS.time, fNIRS.samplerate (5-6 Hz, per file), montage.chan_lab (28 10-5 labels), motion_marker.<start,fist,palm,table,end> (2h/move) or <start,end,sharp_*,soft_*> (stim) sample indices. wl1 = 760 nm and wl2 = 850 nm from the release's Code.zip CalculateWlToHb_3.m: "dpf1=6.2966; %DPF for 760 nm", "dpf2=5.23433; %DPF for 850 nm"; ReadSegments.m requires 'wl1', 'wl2', 'samplerate', 'motion_marker' and validates samplerate positive.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 87 of 87 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: channel labels in the source (fNIRS.montage.chan_lab, channel order): c5h, fcc3, ccp3, c3h, ccp1, fcc1, c1h, fccz, fc1h, ccpz, c2h, ccp2, cp2h, fcc2, c4h, fcc4, ccp4, c6h, cp1h, cppz, p1h, p2h, ppoz, fc2h, ffcz, f2h, f1h, affz; signal arrays without a probe layout: source/detector indices are the channel numbers; time from fNIRS.time.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (e) none.
+
+## Events
+
+- 8967 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+
+## Known gaps
+
+- no associated paper identified.
+- no licence stated by the source.
+- files without fNIRS (fNIRS.samplerate == 0; make_nirs_figures.m: "if ~isfield(data, 'fNIRS') || data.fNIRS.samplerate == 0" skips them; 'create_files also produces EEG-only files') are not converted (Subject4).
+- the channel -> source/detector pairing is not listed; the source has 2-D layout positions (montage src_pos/det_pos/chan_pos) and 10-5 labels (10 sources, 10 detectors, 28 channels) that are not converted: source/detector indices are the channel numbers 1-28.
+- motion_marker values are MATLAB (1-based) sample indices; onset = fNIRS.time at index-1, relative to the first sample (checked against the simultaneous EEG.motion_marker times).
+- fNIRS.evt_sample (trigger sample list), the EEG struct (21 ch, 250 Hz) and the accelerometer (fNIRS.acc) are not converted; signal unit not stated -> n/a.
+
