@@ -1,17 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "NIRS and EEG during hand movements and stimulation in healthy adults",
+  "description": "This dataset contains simultaneous functional near-infrared spectroscopy (fNIRS) and EEG recordings from 29 healthy adults performing hand movements and receiving tactile stimulation with a mirror. It comprises 87 continuous-wave amplitude recordings (about 7 hours in total) across three task labels (2h, move, stim), converted to BIDS-NIRS with SNIRF files and event annotations. The data were converted from a public NITRC release; optode positions and EEG signals were not converted.",
+  "methods_description": "fNIRS recordings used 28 channels (10 sources, 10 detectors) at 760 and 850 nm with a sampling rate of 5-6 Hz, with simultaneous 21-channel EEG at 250 Hz and an accelerometer in the original release. Task events (start, fist, palm, table, end for movement tasks; sharp and soft stimulation for the tactile task) were derived from motion markers. Raw intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
+  "license": "unknown",
+  "dataset_type": "raw",
   "authors": {
     "n/a": {}
   },
-  "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
-  "license": "unknown",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Near-infrared spectroscopy"
+    },
+    {
+      "term": "hand movement"
+    },
+    {
+      "term": "tactile stimulation"
+    },
+    {
+      "term": "mirror therapy"
+    },
+    {
+      "term": "healthy adults"
+    }
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/nm000810",
@@ -24,38 +44,24 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
   "sizes": [
-    "69.96 MB (88 files)"
+    "503 MB (90 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "A converted copy of a public NITRC release of simultaneous fNIRS and EEG recordings from healthy participants performing hand movements (fist, palm, table) and receiving tactile stimulation with a mirror. The BIDS-NIRS version contains continuous-wave amplitude data at two wavelengths (760 and 850 nm) from 28 channels, with event markers, for 29 subjects across three tasks (2h, move, stim) and about 7 hours of recording.",
-  "methods_description": "fNIRS was recorded at 5-6 Hz with 28 channels (10 sources, 10 detectors) placed using 10-5 labels over sensorimotor areas, at wavelengths of 760 and 850 nm. EEG (21 channels, 250 Hz) and accelerometer data were recorded simultaneously but not converted. The raw intensity tables were converted to SNIRF 1.1 without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "hand movement"
-    },
-    {
-      "term": "tactile stimulation"
-    },
-    {
-      "term": "mirror therapy"
-    },
-    {
-      "term": "motor cortex"
-    }
-  ],
-  "source_hash": "b9261dc55875d949f58531e1004f7b4fb0cd6a71e518af6b69f8e828f7ce0a33"
+  "source_hash": "8d4f9a30ee10648fe1530c9df9a0011e6b2f80102ff279821ae7d4c7f004a582"
 }
