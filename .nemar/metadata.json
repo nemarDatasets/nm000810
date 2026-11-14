@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NIRS, EEG and motion during hand movements and tactile stimulation with a mirror in healthy participants (2026)",
-  "description": "Simultaneous functional near-infrared spectroscopy (fNIRS) and EEG recordings, with motion markers, from 29 healthy participants performing hand movements and receiving tactile stimulation with a mirror. The BIDS-NIRS conversion contains 87 recordings (about 7 hours) of continuous-wave amplitude data from 28 channels at 760 and 850 nm, sampled at 5-6 Hz, with event annotations. Tasks are labeled move, stim and 2h. The EEG and accelerometer data of the original release were not converted.",
-  "methods_description": "fNIRS recordings of 28 channels at 760 nm and 850 nm wavelengths with a sampling rate of 5-6 Hz, placed according to 10-5 labels (10 sources, 10 detectors). Simultaneous EEG (21 channels, 250 Hz) and accelerometer data were recorded in the original release. Participants performed hand movements (fist, palm, table) or received sharp and soft tactile stimulation with a mirror. Signal tables were converted to SNIRF 1.1 without filtering or resampling.",
-  "license": "unknown",
+  "description": "A collection of simultaneous functional near-infrared spectroscopy (fNIRS) and EEG recordings, with motion markers, from 29 healthy participants performing hand movements and receiving tactile stimulation with a mirror. The BIDS-NIRS conversion contains 87 recordings (about 7 hours) of continuous-wave amplitude data at 760 and 850 nm across 28 channels, sampled at 5-6 Hz. Tasks are labelled 2h, move and stim, with event markers for the movement and stimulation phases.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 28 channels at 10-5 positions, sampled at 5-6 Hz. EEG (21 channels, 250 Hz) and accelerometer data were recorded simultaneously. Participants performed hand movements (fist, palm, table) or received sharp and soft tactile stimulation with a mirror. The raw intensity tables were converted to SNIRF without filtering or resampling.",
+  "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "n/a": {}
@@ -17,23 +17,16 @@
       "term": "EEG"
     },
     {
+      "term": "Near-infrared spectroscopy"
+    },
+    {
       "term": "hand movement"
     },
     {
       "term": "tactile stimulation"
     },
     {
-      "term": "mirror therapy"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Healthy Volunteers",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D064368"
+      "term": "mirror"
     }
   ],
   "related_identifiers": [
@@ -67,5 +60,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "3ba837605856f6401efb611c2b5eb0af98352bbf6a8be91ff489ebb7d1d327f8"
+  "source_hash": "3a082e0eabff8d67cb5253891df656c41ccb87579506f0772d0f2796f3f70c2c"
 }
