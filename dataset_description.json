@@ -1,5 +1,5 @@
 {
-  "Name": "NIRS and EEG during hand movements and stimulation in healthy adults",
+  "Name": "NIRS, EEG and motion during hand movements and tactile stimulation with a mirror in healthy participants (2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "unknown",
@@ -13,7 +13,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "7c18783a3b",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000810/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],

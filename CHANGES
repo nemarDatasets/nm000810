@@ -1,3 +1,7 @@
+1.0.5
+  - Name changed to "NIRS, EEG and motion during hand movements and tactile stimulation with a mirror in healthy participants (2026)" (was "NIRS and EEG during hand movements and stimulation in healthy adults"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.4
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
