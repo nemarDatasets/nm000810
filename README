@@ -10,7 +10,7 @@ NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand move
 
 - Repository: other (:nitrc:1748)
 - URL: https://www.nitrc.org/frs/?group_id=1748
-- Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
+- Licence stated by the source: 'Attribution', with no version (NITRC project page, License field, category 'Creative Commons License'; read 2026-11-13); declared here as CC-BY-4.0.
 
 ## Contents of this copy
 
@@ -46,7 +46,6 @@ NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand move
 ## Known gaps
 
 - no associated paper identified.
-- no licence stated by the source.
 - files without fNIRS (fNIRS.samplerate == 0; make_nirs_figures.m: "if ~isfield(data, 'fNIRS') || data.fNIRS.samplerate == 0" skips them; 'create_files also produces EEG-only files') are not converted (Subject4).
 - the channel -> source/detector pairing is not listed; the source has 2-D layout positions (montage src_pos/det_pos/chan_pos) and 10-5 labels (10 sources, 10 detectors, 28 channels) that are not converted: source/detector indices are the channel numbers 1-28.
 - motion_marker values are MATLAB (1-based) sample indices; onset = fNIRS.time at index-1, relative to the first sample (checked against the simultaneous EEG.motion_marker times).
@@ -64,7 +63,7 @@ NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand move
 - Repository record: https://www.nitrc.org/frs/?group_id=1748
 - Association with this dataset: no-paper (data statement: NITRC file release page only (group 1748, data.zip 433 MB); no linked paper / deposit ReferencesAndLinks https://www.nitrc.org/frs/?group_id=174 [...]; N: not stated / deposit 29 sub-* folders, 87 recordings; task: hand movements and tactile stimulation with mirror / deposit TaskName move, stim, 2h; device: not stated / deposit 28 channels x 760/850 nm, 5-6 Hz (MATLAB structs); authors: not stated / deposit Authors n/a).
 - Checked against this deposit at commit 61952e37fcc5 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- No copy of the repository record in this deposit: the licence of the available copy (repository page (licence of the release)) does not allow redistribution; citation and short quotes only.
+- No copy of the repository record in this deposit; citation and short quotes only.
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
 - Disagrees (0): nothing.

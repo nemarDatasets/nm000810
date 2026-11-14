@@ -1,3 +1,8 @@
+1.0.6
+  - dataset_description.json License changed from unknown to CC-BY-4.0: the source (NITRC) lists the licence as 'Attribution' with no version (re-checked 2026-11-13)
+  - README and sourcedata licence lines now quote the source's licence wording and give the declared licence (re-checked 2026-11-13)
+  - README: removed the statement that the release licence does not allow redistribution (the source lists 'Attribution', declared CC-BY-4.0); sourcedata/LICENCE-source.txt now gives the licence URL (re-checked 2026-11-13)
+
 1.0.5
   - Name changed to "NIRS, EEG and motion during hand movements and tactile stimulation with a mirror in healthy participants (2026)" (was "NIRS and EEG during hand movements and stimulation in healthy adults"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve

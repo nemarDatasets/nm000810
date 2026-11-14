@@ -5,7 +5,7 @@
 - Source: other :nitrc:1748, URL https://www.nitrc.org/frs/?group_id=1748
 - Title (repository metadata): NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror: Tool/Resource Filelist
 - Retrieved: 2026-11-03T23:52:22Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: unknown (unknown); see LICENCE-source.txt.
+- Licence stated by the source: 'Attribution', with no version (NITRC project page, License field, category 'Creative Commons License'; read 2026-11-13); declared here as CC-BY-4.0; see LICENCE-source.txt.
 - Files: 2 of 2 original files (454,213,960 of 454,213,960 bytes), same relative paths as released. Archives are kept as released (not unpacked).
 - Checksums: other_nitrc_1748/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 2}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 2 files) are not part of the release and are not included.

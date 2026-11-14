@@ -1,5 +1,5 @@
-Licence of the original release (:nitrc:1748) as stated by the source: unknown
-Licence URL: unknown
-Licence statement source: unknown
-Redistribution (census reading of the licence): none stated
+Licence of the original release (:nitrc:1748) as stated by the source: 'Attribution', with no version (NITRC project page, License field, category 'Creative Commons License'; read 2026-11-13); declared here as CC-BY-4.0
+Licence URL: none given by the source (its licence note quotes http://creativecommons.org/about/licenses/); declared licence CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/legalcode
+Licence statement source: NITRC project page, License field (https://www.nitrc.org/project/?group_id=1748, read 2026-11-13)
+Redistribution (census reading of the licence): open (attribution)
 This private NEMAR copy of the original files was approved by Bruno Aristimunha (24 Oct 2026, private copy allowed). It is not a publication or redistribution of the release; obtain the data from the original repository.
