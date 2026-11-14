@@ -79,7 +79,7 @@
   "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
   "withheld_paths": [],
   "copy_licence": "repository page (licence of the release)",
-  "quotes": "short (copy licence does not allow redistribution)",
+  "quotes": "short (cut to 200 characters when matched; the declared licence, CC-BY-4.0, allows redistribution)",
   "NIRSPlacementScheme_rule": {
    "class": "none",
    "why": "no placement facts"
