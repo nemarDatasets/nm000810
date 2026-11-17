@@ -31,7 +31,6 @@ NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand move
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 87 of 87 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: channel labels in the source (fNIRS.montage.chan_lab, channel order): c5h, fcc3, ccp3, c3h, ccp1, fcc1, c1h, fccz, fc1h, ccpz, c2h, ccp2, cp2h, fcc2, c4h, fcc4, ccp4, c6h, cp1h, cppz, p1h, p2h, ppoz, fc2h, ffcz, f2h, f1h, affz; signal arrays without a probe layout: source/detector indices are the channel numbers; time from fNIRS.time.
 
 ## Optode positions
