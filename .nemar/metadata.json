@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NIRS, EEG and motion during hand movements and tactile stimulation with a mirror in healthy participants (2026)",
-  "description": "A collection of simultaneous functional near-infrared spectroscopy (fNIRS) and EEG recordings, with motion markers, from 29 healthy participants performing hand movements and receiving tactile stimulation with a mirror. The BIDS-NIRS conversion contains 87 recordings (about 7 hours) of continuous-wave amplitude data at 760 and 850 nm across 28 channels, sampled at 5-6 Hz. Tasks are labelled 2h, move and stim, with event markers for the movement and stimulation phases.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 28 channels at 10-5 positions, sampled at 5-6 Hz. EEG (21 channels, 250 Hz) and accelerometer data were recorded simultaneously. Participants performed hand movements (fist, palm, table) or received sharp and soft tactile stimulation with a mirror. The raw intensity tables were converted to SNIRF without filtering or resampling.",
+  "description": "Simultaneous functional near-infrared spectroscopy (fNIRS), EEG and motion recordings from healthy participants performing hand movements and receiving tactile stimulation with a mirror. This BIDS-NIRS (SNIRF) copy contains 87 recordings from 29 subjects (about 7 hours) across the tasks move, stim and 2h. Each recording has 28 channels at 760 and 850 nm, sampled at 5-6 Hz, with event markers for the movement and stimulation conditions.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 28 channels labelled in the 10-5 system, at a sampling rate of 5-6 Hz. EEG was recorded with 21 channels at 250 Hz, together with accelerometer data. Participants performed hand movements (fist, palm, table) and received sharp and soft tactile stimulation with a mirror. Marker indices were converted to events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,7 +17,7 @@
       "term": "EEG"
     },
     {
-      "term": "Near-infrared spectroscopy"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "hand movement"
@@ -27,6 +27,9 @@
     },
     {
       "term": "mirror"
+    },
+    {
+      "term": "motion"
     }
   ],
   "related_identifiers": [
@@ -60,5 +63,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "3a082e0eabff8d67cb5253891df656c41ccb87579506f0772d0f2796f3f70c2c"
+  "source_hash": "da9cf24f5d0b049b2df034ba3f1ac6bdf07aa73ba9ae70b53c5e9974a8b2404a"
 }
