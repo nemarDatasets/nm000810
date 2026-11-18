@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NIRS, EEG and motion during hand movements and tactile stimulation with a mirror in healthy participants (2026)",
-  "description": "Simultaneous functional near-infrared spectroscopy (fNIRS), EEG and motion recordings from healthy participants performing hand movements and receiving tactile stimulation with a mirror. This BIDS-NIRS (SNIRF) copy contains 87 recordings from 29 subjects (about 7 hours) across the tasks move, stim and 2h. Each recording has 28 channels at 760 and 850 nm, sampled at 5-6 Hz, with event markers for the movement and stimulation conditions.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 28 channels labelled in the 10-5 system, at a sampling rate of 5-6 Hz. EEG was recorded with 21 channels at 250 Hz, together with accelerometer data. Participants performed hand movements (fist, palm, table) and received sharp and soft tactile stimulation with a mirror. Marker indices were converted to events.",
+  "description": "Simultaneous functional near-infrared spectroscopy (fNIRS) and EEG recordings, with motion markers, from 29 healthy participants performing hand movements and receiving tactile stimulation with a mirror. This copy contains 87 recordings (about 7 hours) converted to BIDS-NIRS in SNIRF format. Each recording has 28 channels at 760 and 850 nm sampled at 5-6 Hz and is annotated with movement and stimulation events.",
+  "methods_description": "fNIRS continuous-wave recordings at 760 and 850 nm over 28 channels (10 sources, 10 detectors, 10-5 labels), sampled at 5-6 Hz, with simultaneous 21-channel EEG at 250 Hz and accelerometer data. Tasks were hand movements (fist, palm, table) and tactile stimulation (sharp and soft) with a mirror. Only the fNIRS table files were converted to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,10 +17,12 @@
       "term": "EEG"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "hand movement"
+      "term": "hand movements"
     },
     {
       "term": "tactile stimulation"
@@ -63,5 +65,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "da9cf24f5d0b049b2df034ba3f1ac6bdf07aa73ba9ae70b53c5e9974a8b2404a"
+  "source_hash": "ef832e2569270dec1e48c4e8acbb2141fd82a6522bf66073c5c7a6ecc19a8637"
 }
