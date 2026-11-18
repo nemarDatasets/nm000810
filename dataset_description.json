@@ -22,5 +22,6 @@
       "URL": "https://www.nitrc.org/frs/?group_id=1748"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Version": "1.0.10"
 }
