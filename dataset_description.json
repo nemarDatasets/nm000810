@@ -13,7 +13,8 @@
     "Pavel D. Bobrov"
   ],
   "ReferencesAndLinks": [
-    "https://www.nitrc.org/frs/?group_id=1748"
+    "https://www.nitrc.org/frs/?group_id=1748",
+    "https://doi.org/10.24075/brsmu.2025.052"
   ],
   "GeneratedBy": [
     {
@@ -29,5 +30,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.11"
+  "Version": "1.0.11",
+  "EthicsApprovals": [
+    "Ethics Committee of the Institute of Clinical Psychology and Social Work, Pirogov Russian National Research Medical University (protocol No. 28 dated 23 October 2024)"
+  ]
 }
