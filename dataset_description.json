@@ -1,10 +1,16 @@
 {
-  "Name": "NIRS, EEG and motion during hand movements and tactile stimulation with a mirror in healthy participants (2026)",
+  "Name": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "n/a"
+    "Olesya A. Mokienko",
+    "Mikhail R. Isaev",
+    "Ekaterina D. Shagina",
+    "Anna A. Soloveva",
+    "Valeria Yu. Ratnikova",
+    "Vladimir A. Kataitsev",
+    "Pavel D. Bobrov"
   ],
   "ReferencesAndLinks": [
     "https://www.nitrc.org/frs/?group_id=1748"
