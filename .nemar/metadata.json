@@ -1,13 +1,20 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "NIRS, EEG and motion during hand movements and tactile stimulation with a mirror in healthy participants (2026)",
-  "description": "Simultaneous functional near-infrared spectroscopy (fNIRS) and EEG recordings, with motion markers, from 29 healthy participants performing hand movements and receiving tactile stimulation with a mirror. This copy contains 87 recordings (about 7 hours) converted to BIDS-NIRS in SNIRF format. Each recording has 28 channels at 760 and 850 nm sampled at 5-6 Hz and is annotated with movement and stimulation events.",
-  "methods_description": "fNIRS continuous-wave recordings at 760 and 850 nm over 28 channels (10 sources, 10 detectors, 10-5 labels), sampled at 5-6 Hz, with simultaneous 21-channel EEG at 250 Hz and accelerometer data. Tasks were hand movements (fist, palm, table) and tactile stimulation (sharp and soft) with a mirror. Only the fNIRS table files were converted to SNIRF.",
+  "pipeline_stage": "enriched",
+  "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
+  "description": "Simultaneous functional near-infrared spectroscopy (fNIRS) and EEG recordings from healthy participants performing hand movements (fist, palm, table) and receiving tactile stimulation with a mirror. This BIDS-NIRS copy contains 87 recordings from 29 subjects (about 7 hours) with 28 channels at 760 and 850 nm, sampled at 5-6 Hz. Only the continuous-wave amplitude tables were converted to SNIRF; the original EEG, accelerometer and MATLAB files remain in the source release.",
+  "methods_description": "fNIRS recordings of 28 channels (10 sources, 10 detectors, 10-5 labelled montage) at 760 and 850 nm with 5-6 Hz sampling. The original release also contained simultaneous 21-channel EEG (250 Hz) and accelerometer data, but these are not included in this converted copy. Tasks were hand movements (task label 'move'), a task labelled '2h' in the source release (its meaning is not documented there; it uses the same fist/palm/table movement markers as 'move'), and tactile stimulation with a mirror (task label 'stim'). Event markers were converted to BIDS events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "n/a": {}
+    "n/a": {},
+    "Olesya A. Mokienko": {},
+    "Mikhail R. Isaev": {},
+    "Ekaterina D. Shagina": {},
+    "Anna A. Soloveva": {},
+    "Valeria Yu. Ratnikova": {},
+    "Vladimir A. Kataitsev": {},
+    "Pavel D. Bobrov": {}
   },
   "keywords": [
     {
@@ -17,21 +24,16 @@
       "term": "EEG"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-infrared spectroscopy"
     },
     {
-      "term": "hand movements"
+      "term": "hand movement"
     },
     {
       "term": "tactile stimulation"
     },
     {
       "term": "mirror"
-    },
-    {
-      "term": "motion"
     }
   ],
   "related_identifiers": [
@@ -63,7 +65,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "ef832e2569270dec1e48c4e8acbb2141fd82a6522bf66073c5c7a6ecc19a8637"
+  "source_hash": "80ec122ec9c5a60b4e49244cd2d19ba9ee541e0b73e70117d5d41189520745a0"
 }
