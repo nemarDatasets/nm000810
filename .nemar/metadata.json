@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
-  "description": "Simultaneous fNIRS and EEG recordings from 29 healthy participants performing hand movements and receiving tactile stimulation in a mirror visual feedback paradigm. This BIDS copy contains the fNIRS data only: 87 recordings (about 7 hours) with 28 channels at 760 and 850 nm, sampled at 5-6 Hz. The EEG and accelerometer recordings of the original NITRC release are not converted and remain available from the source repository. The original NITRC release was converted to BIDS-NIRS (SNIRF), with events for movement and stimulation tasks.",
-  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm with 28 channels at 5-6 Hz in 10-5 positions. The original release also included simultaneous EEG (21 channels, 250 Hz) and accelerometer data, which are not part of this converted copy. Tasks were hand movements (fist, palm, table) and tactile stimulation (sharp and soft) with a mirror. Raw intensity tables were converted to SNIRF without filtering or resampling.",
+  "description": "fNIRS recordings from 29 healthy participants performing hand movements and receiving tactile stimulation in a mirror visual feedback paradigm. The fNIRS data comprise 28 channels at 760 and 850 nm sampled at 5-6 Hz, in 87 recordings totaling about 7 hours. This copy is a BIDS-NIRS (SNIRF) conversion of the public NITRC release, with event markers for movement and stimulation tasks. The original release also included simultaneous EEG and accelerometer data, which are not part of this converted copy.",
+  "methods_description": "fNIRS recordings used 28 channels with 760 and 850 nm wavelengths at 5-6 Hz, with simultaneous EEG (21 channels, 250 Hz) and accelerometer data in the source release. Tasks included hand movements (fist, palm), a two-hand condition, and sharp/soft tactile stimulation with a mirror. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,10 +24,10 @@
       "term": "mirror visual feedback"
     },
     {
-      "term": "hand movement"
+      "term": "tactile stimulation"
     },
     {
-      "term": "tactile stimulation"
+      "term": "hand movement"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -49,7 +49,7 @@
     {
       "identifier": "10.24075/brsmu.2025.052",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -72,5 +72,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "1660511c7b5e2de9469e718e189a06508e67ed00c04fb39baa8f5ae23b7a84b9"
+  "source_hash": "a71353917fbd02ec84640e9c19707f5de76c83d3181bfeacf9c7a18f2e80f7f8"
 }
