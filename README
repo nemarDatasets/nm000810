@@ -30,7 +30,6 @@ NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand move
 - MATLAB struct fNIRS per file (data.zip!Subject<k>_<condition>.mat): wl1 / wl2 (time x 28 raw intensity), time vector fNIRS.time, fNIRS.samplerate (5-6 Hz, per file), montage.chan_lab (28 10-5 labels), motion_marker.<start,fist,palm,table,end> (2h/move) or <start,end,sharp_*,soft_*> (stim) sample indices. wl1 = 760 nm and wl2 = 850 nm from the release's Code.zip CalculateWlToHb_3.m: "dpf1=6.2966; %DPF for 760 nm", "dpf2=5.23433; %DPF for 850 nm"; ReadSegments.m requires 'wl1', 'wl2', 'samplerate', 'motion_marker' and validates samplerate positive.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 87 of 87 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: channel labels in the source (fNIRS.montage.chan_lab, channel order): c5h, fcc3, ccp3, c3h, ccp1, fcc1, c1h, fccz, fc1h, ccpz, c2h, ccp2, cp2h, fcc2, c4h, fcc4, ccp4, c6h, cp1h, cppz, p1h, p2h, ppoz, fc2h, ffcz, f2h, f1h, affz; signal arrays without a probe layout: source/detector indices are the channel numbers; time from fNIRS.time.
 
 ## Optode positions
@@ -66,3 +65,6 @@ NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand move
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
 - Disagrees (0): nothing.
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 87 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
