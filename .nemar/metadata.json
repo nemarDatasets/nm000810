@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror: Tool/Resource Filelist",
-  "description": "fNIRS recordings from 29 healthy participants performing hand movements and receiving tactile stimulation in a mirror visual feedback setting. The BIDS-NIRS copy contains 87 SNIRF recordings (28 channels, 760/850 nm, about 5 Hz) with event markers for the tasks move, stim and 2h. The source release also contained simultaneous EEG, but the EEG data are not included in this converted copy. The data support research on neurophysiological markers of the mirror-induced illusion.",
-  "methods_description": "Continuous-wave fNIRS (760 and 850 nm, 28 channels, about 5 Hz sampling) was recorded during hand movements and tactile stimulation with a mirror. The source release also contained simultaneous EEG, which is not included in this converted copy. Source tables and MATLAB structs were converted to SNIRF 1.1 without filtering or resampling, and event codes were taken from the motion markers.",
+  "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
+  "description": "Simultaneous fNIRS and EEG recordings from 29 healthy participants performing hand movements and receiving tactile stimulation in a mirror visual feedback setting. This BIDS-NIRS (SNIRF) conversion contains the 87 continuous-wave fNIRS recordings (28 channels, 760 and 850 nm, about 5-6 Hz depending on the file) with event markers for the move, stim and 2h tasks. The simultaneous EEG (21 channels, 250 Hz) is part of the original release but is not converted here. The data support research on neurophysiological markers of the mirror-induced illusion (see the associated paper, doi:10.24075/brsmu.2025.052).",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 28 channels (10-5 labels) at about 5-6 Hz (per file), simultaneously with 21-channel EEG at 250 Hz in the original release; the EEG was not converted. Participants performed hand movements (move, 2h tasks) and received sharp and soft tactile stimulation (stim task) with a mirror. Event markers were converted to BIDS events. Raw intensity was written to SNIRF as CW amplitude without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,9 +33,28 @@
       "term": "hand movement"
     },
     {
+      "term": "mirror illusion"
+    },
+    {
+      "term": "multimodal EEG-fNIRS"
+    },
+    {
+      "term": "healthy participants"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Touch Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014110"
     }
   ],
   "related_identifiers": [
@@ -53,6 +72,11 @@
       "identifier": "10.24075/brsmu.2025.052",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.35179861.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -74,5 +98,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "16b439fea0920912e3a5be127414ef441da770b37c8bee05c1250ac9fd348b7e"
+  "source_hash": "05ec143d6628000e22378f63f916f362e17b3f4a44a9123e16bddbc80304fe29"
 }
