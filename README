@@ -1,26 +1,23 @@
-# NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror: Tool/Resource Filelist
+# Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
-## Original description (repository metadata, shortened)
-
-NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror: Tool/Resource Filelist # We are performing site maintenance. Some features may not not be available at this time. Below is a list of all files for Dataset of NIRS+EEG [...]
 
 
 ## Citation and contact
 
-Olesya A. Mokienko, Mikhail R. Isaev, Ekaterina D. Shagina, Anna A. Soloveva, Valeria Yu. Ratnikova, Vladimir A. Kataitsev, Pavel D. Bobrov. "NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror: Tool/Resource Filelist". https://www.nitrc.org/frs/?group_id=1748. This deposit is a signal-identical BIDS conversion of that release.
+Olesya A. Mokienko, Mikhail R. Isaev, Ekaterina D. Shagina, Anna A. Soloveva, Valeria Yu. Ratnikova, Vladimir A. Kataitsev, Pavel D. Bobrov. "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror". https://www.nitrc.org/frs/?group_id=1748. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
-- Repository: other (:nitrc:1748)
-- URL: https://www.nitrc.org/frs/?group_id=1748
+- Repository: Figshare (author release, doi:10.6084/m9.figshare.35179861.v1) and NITRC mirror (https://www.nitrc.org/frs/?group_id=1748)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.35179861.v1
+- NITRC URL: https://www.nitrc.org/frs/?group_id=1748
 - Licence stated by the source: 'Attribution', with no version (NITRC project page, License field, category 'Creative Commons License'; read 2026-11-13); declared here as CC-BY-4.0.
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the authors' Figshare release doi:10.6084/m9.figshare.35179861.v1 and the NITRC Creative Commons Attribution project release).
 - Ethics approvals recorded in dataset_description.json: Ethics Committee of the Institute of Clinical Psychology and Social Work, Pirogov Russian National Research Medical University (protocol No. 28 dated 23 October 2024).
 
 
@@ -44,7 +41,7 @@ Olesya A. Mokienko, Mikhail R. Isaev, Ekaterina D. Shagina, Anna A. Soloveva, Va
 
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - MATLAB struct fNIRS per file (data.zip!Subject<k>_<condition>.mat): wl1 / wl2 (time x 28 raw intensity), time vector fNIRS.time, fNIRS.samplerate (5-6 Hz, per file), montage.chan_lab (28 10-5 labels), motion_marker.<start,fist,palm,table,end> (2h/move) or <start,end,sharp_*,soft_*> (stim) sample indices. wl1 = 760 nm and wl2 = 850 nm from the release's Code.zip CalculateWlToHb_3.m: "dpf1=6.2966; %DPF for 760 nm", "dpf2=5.23433; %DPF for 850 nm"; ReadSegments.m requires 'wl1', 'wl2', 'samplerate', 'motion_marker' and validates samplerate positive.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is included as sourcedata/subject_map.tsv.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: channel labels in the source (fNIRS.montage.chan_lab, channel order): c5h, fcc3, ccp3, c3h, ccp1, fcc1, c1h, fccz, fc1h, ccpz, c2h, ccp2, cp2h, fcc2, c4h, fcc4, ccp4, c6h, cp1h, cppz, p1h, p2h, ppoz, fc2h, ffcz, f2h, f1h, affz; signal arrays without a probe layout: source/detector indices are the channel numbers; time from fNIRS.time.
 
@@ -65,7 +62,7 @@ Olesya A. Mokienko, Mikhail R. Isaev, Ekaterina D. Shagina, Anna A. Soloveva, Va
 - motion_marker values are MATLAB (1-based) sample indices; onset = fNIRS.time at index-1, relative to the first sample (checked against the simultaneous EEG.motion_marker times).
 - fNIRS.evt_sample (trigger sample list), the EEG struct (21 ch, 250 Hz) and the accelerometer (fNIRS.acc) are not converted; signal unit not stated -> n/a.
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks (version 1.0.14)
 
 - sourcedata/other_nitrc_1748/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.

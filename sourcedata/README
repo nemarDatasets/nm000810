@@ -1,9 +1,9 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR copy
 
 ## other_nitrc_1748/: the original release, exactly as downloaded
 
 - Source: other :nitrc:1748, URL https://www.nitrc.org/frs/?group_id=1748
-- Title (repository metadata): NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror: Tool/Resource Filelist
+- Title (repository metadata): Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror
 - Retrieved: 2026-11-03T23:52:22Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: 'Attribution', with no version (NITRC project page, License field, category 'Creative Commons License'; read 2026-11-13); declared here as CC-BY-4.0; see LICENCE-source.txt.
 - Files: 2 of 2 original files (454,213,960 of 454,213,960 bytes), same relative paths as released. Archives are kept as released (not unpacked).

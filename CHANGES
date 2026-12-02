@@ -1,3 +1,8 @@
+1.0.14 2026-12-02
+  - dataset_description.json & README: stripped NITRC browser page furniture from Name (set to "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror"), pinned author Figshare CC-BY-4.0 dataset DOI 10.6084/m9.figshare.35179861.v1 in SourceDatasets while retaining NITRC URL in ReferencesAndLinks.
+  - README, sourcedata/README, code/README, code/qc/README: removed private-copy and no-licence boilerplate, updated version labels to 1.0.14, and removed stale QC PNG mentions.
+  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+
 1.0.13 2026-12-02
   - Enrichment: Name 'Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror' -> author title.
   - Enrichment: HowToAcknowledge citation.
