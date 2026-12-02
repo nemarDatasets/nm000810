@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
-  "description": "fNIRS recordings from 29 healthy participants performing hand movements and receiving tactile stimulation in a mirror visual feedback paradigm. The fNIRS data comprise 28 channels at 760 and 850 nm sampled at 5-6 Hz, in 87 recordings totaling about 7 hours. This copy is a BIDS-NIRS (SNIRF) conversion of the public NITRC release, with event markers for movement and stimulation tasks. The original release also included simultaneous EEG and accelerometer data, which are not part of this converted copy.",
-  "methods_description": "fNIRS recordings used 28 channels with 760 and 850 nm wavelengths at 5-6 Hz, with simultaneous EEG (21 channels, 250 Hz) and accelerometer data in the source release. Tasks included hand movements (fist, palm), a two-hand condition, and sharp/soft tactile stimulation with a mirror. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
+  "title": "NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror: Tool/Resource Filelist",
+  "description": "fNIRS recordings from 29 healthy participants performing hand movements and receiving tactile stimulation in a mirror visual feedback setting. The BIDS-NIRS copy contains 87 SNIRF recordings (28 channels, 760/850 nm, about 5 Hz) with event markers for the tasks move, stim and 2h. The source release also contained simultaneous EEG, but the EEG data are not included in this converted copy. The data support research on neurophysiological markers of the mirror-induced illusion.",
+  "methods_description": "Continuous-wave fNIRS (760 and 850 nm, 28 channels, about 5 Hz sampling) was recorded during hand movements and tactile stimulation with a mirror. The source release also contained simultaneous EEG, which is not included in this converted copy. Source tables and MATLAB structs were converted to SNIRF 1.1 without filtering or resampling, and event codes were taken from the motion markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,6 +19,9 @@
   "keywords": [
     {
       "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
     },
     {
       "term": "mirror visual feedback"
@@ -58,12 +61,11 @@
     "nirs"
   ],
   "sizes": [
-    "503 MB (90 files)"
+    "573 MB (177 files)"
   ],
   "formats": [
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -72,5 +74,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "a71353917fbd02ec84640e9c19707f5de76c83d3181bfeacf9c7a18f2e80f7f8"
+  "source_hash": "16b439fea0920912e3a5be127414ef441da770b37c8bee05c1250ac9fd348b7e"
 }
