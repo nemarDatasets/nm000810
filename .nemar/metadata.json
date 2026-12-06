@@ -2,14 +2,16 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
-  "description": "Simultaneous fNIRS and EEG recordings from 29 healthy participants performing hand movements and receiving tactile stimulation in a mirror visual feedback setting. This BIDS-NIRS (SNIRF) conversion contains the 87 continuous-wave fNIRS recordings (28 channels, 760 and 850 nm, about 5-6 Hz depending on the file) with event markers for the move, stim and 2h tasks. The simultaneous EEG (21 channels, 250 Hz) is part of the original release but is not converted here. The data support research on neurophysiological markers of the mirror-induced illusion (see the associated paper, doi:10.24075/brsmu.2025.052).",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 28 channels (10-5 labels) at about 5-6 Hz (per file), simultaneously with 21-channel EEG at 250 Hz in the original release; the EEG was not converted. Participants performed hand movements (move, 2h tasks) and received sharp and soft tactile stimulation (stim task) with a mirror. Event markers were converted to BIDS events. Raw intensity was written to SNIRF as CW amplitude without filtering or resampling.",
+  "description": "fNIRS recordings from 29 healthy participants who performed hand movements and received tactile stimulation with mirror visual feedback. The source release (figshare/NITRC) was recorded simultaneously with EEG, but this deposit is a BIDS-NIRS (SNIRF) conversion of the fNIRS signals only. The EEG and accelerometer data are not converted and remain available from the source repository. It contains 87 recordings with 28 channels at 760 and 850 nm, sampled at about 5 Hz, across the tasks 2h, move and stim. The data support research on neurophysiological markers of the mirror-induced illusion.",
+  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm over 28 channels (10 sources, 10 detectors, 10-5 labels) at 5-6 Hz. The original recordings were made simultaneously with EEG (21 channels, 250 Hz) and accelerometer data, which are not included in this deposit. Participants performed hand movements (fist, palm) and received sharp and soft tactile stimulation with a mirror. Event markers were converted to BIDS events. Signals were not filtered or resampled during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "n/a": {},
     "Olesya A. Mokienko": {},
-    "Mikhail R. Isaev": {},
+    "Mikhail R. Isaev": {
+      "orcid": "0000-0002-3907-5056"
+    },
     "Ekaterina D. Shagina": {},
     "Anna A. Soloveva": {},
     "Valeria Yu. Ratnikova": {},
@@ -21,7 +23,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
+      "term": "healthy participants"
     },
     {
       "term": "mirror visual feedback"
@@ -33,28 +35,9 @@
       "term": "hand movement"
     },
     {
-      "term": "mirror illusion"
-    },
-    {
-      "term": "multimodal EEG-fNIRS"
-    },
-    {
-      "term": "healthy participants"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Touch Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014110"
     }
   ],
   "related_identifiers": [
@@ -71,7 +54,7 @@
     {
       "identifier": "10.24075/brsmu.2025.052",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.35179861.v1",
@@ -98,5 +81,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "05ec143d6628000e22378f63f916f362e17b3f4a44a9123e16bddbc80304fe29"
+  "source_hash": "3bb68134d708426fb79b555b9673466207398817fd79bc3b0fa65dfe602872c4"
 }
