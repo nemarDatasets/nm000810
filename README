@@ -1,5 +1,8 @@
 # Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror
 
+## What this dataset is
+
+BIDS (raw) fNIRS dataset: Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror. This deposit contains 29 participant(s); 87 SNIRF recording(s); task(s): 2h, move, stim. Source record: https://doi.org/10.6084/m9.figshare.35179861.v1.
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 

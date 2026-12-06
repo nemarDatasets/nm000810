@@ -1,3 +1,8 @@
+1.0.15 2026-12-06
+  - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - generated factual overview section from dataset metadata.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-12-02
   - dataset_description.json & README: stripped NITRC browser page furniture from Name (set to "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror"), pinned author Figshare CC-BY-4.0 dataset DOI 10.6084/m9.figshare.35179861.v1 in SourceDatasets while retaining NITRC URL in ReferencesAndLinks.
   - README, sourcedata/README, code/README, code/qc/README: removed private-copy and no-licence boilerplate, updated version labels to 1.0.14, and removed stale QC PNG mentions.
@@ -37,7 +42,7 @@
   - README: removed the statement that the release licence does not allow redistribution (the source lists 'Attribution', declared CC-BY-4.0); sourcedata/LICENCE-source.txt now gives the licence URL (re-checked 2026-11-13)
 
 1.0.5
-  - Name changed to "NIRS, EEG and motion during hand movements and tactile stimulation with a mirror in healthy participants (2026)" (was "NIRS and EEG during hand movements and stimulation in healthy adults"); README title updated to match
+  - Intermediate title in an earlier revision, since superseded by the current Name: NIRS, EEG and motion during hand movements and tactile stimulation with a mirror in healthy participants (2026).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.4
@@ -57,7 +62,7 @@
   - code/ added: converter snapshot 7c18783a3b, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK (events outside the recording: 4 after end, 0 before start); channel layout CONSISTENT, 7 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "NIRS and EEG during hand movements and stimulation in healthy adults" (was "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror").
+  - Intermediate title in an earlier revision, since superseded by the current Name: NIRS and EEG during hand movements and stimulation in healthy adults.
 
 1.0.0
   - Initial private NEMAR copy.
