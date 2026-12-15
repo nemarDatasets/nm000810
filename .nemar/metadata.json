@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
-  "description": "fNIRS recordings from 29 healthy participants who performed hand movements and received tactile stimulation with mirror visual feedback. The source release (figshare/NITRC) was recorded simultaneously with EEG, but this deposit is a BIDS-NIRS (SNIRF) conversion of the fNIRS signals only. The EEG and accelerometer data are not converted and remain available from the source repository. It contains 87 recordings with 28 channels at 760 and 850 nm, sampled at about 5 Hz, across the tasks 2h, move and stim. The data support research on neurophysiological markers of the mirror-induced illusion.",
-  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm over 28 channels (10 sources, 10 detectors, 10-5 labels) at 5-6 Hz. The original recordings were made simultaneously with EEG (21 channels, 250 Hz) and accelerometer data, which are not included in this deposit. Participants performed hand movements (fist, palm) and received sharp and soft tactile stimulation with a mirror. Event markers were converted to BIDS events. Signals were not filtered or resampled during conversion.",
+  "description": "This dataset contains fNIRS recordings from 29 healthy participants performing hand movements and receiving tactile stimulation with a mirror, acquired simultaneously with EEG in the original study. It includes 87 continuous-wave fNIRS recordings (28 channels, 760/850 nm, about 5 Hz) with event markers, converted to BIDS-NIRS in SNIRF format. Only the fNIRS data were converted; the simultaneous EEG is not part of this deposit. The data support research on neurophysiological markers of the mirror visual feedback illusion.",
+  "methods_description": "Continuous-wave fNIRS (760 and 850 nm, 28 channels, 5-6 Hz) was recorded simultaneously with 21-channel EEG (250 Hz) during hand movement, mirror-based and tactile stimulation tasks. Raw intensity tables were converted to SNIRF 1.1 without filtering or resampling, and event markers were converted to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "healthy participants"
+      "term": "EEG"
     },
     {
       "term": "mirror visual feedback"
@@ -54,7 +54,7 @@
     {
       "identifier": "10.24075/brsmu.2025.052",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.6084/m9.figshare.35179861.v1",
@@ -81,5 +81,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "3bb68134d708426fb79b555b9673466207398817fd79bc3b0fa65dfe602872c4"
+  "source_hash": "c43f3576ad9327c6c6de00f2d31f70818b5371ffc8adb0743cc9d477891cc3fb"
 }
