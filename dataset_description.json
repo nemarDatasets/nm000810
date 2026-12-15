@@ -32,7 +32,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite Olesya A. Mokienko, Mikhail R. Isaev, Ekaterina D. Shagina, Anna A. Soloveva, Valeria Yu. Ratnikova, Vladimir A. Kataitsev, Pavel D. Bobrov. \"Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror\". https://doi.org/10.6084/m9.figshare.35179861.v1 (NITRC mirror: https://www.nitrc.org/frs/?group_id=1748), the associated paper (https://doi.org/10.24075/brsmu.2025.052), and this NEMAR deposit.",
-  "Version": "1.0.15",
+  "Version": "1.0.16",
   "EthicsApprovals": [
     "Ethics Committee of the Institute of Clinical Psychology and Social Work, Pirogov Russian National Research Medical University (protocol No. 28 dated 23 October 2024)"
   ]
