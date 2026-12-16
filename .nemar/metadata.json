@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
-  "description": "This dataset contains fNIRS recordings from 29 healthy participants performing hand movements and receiving tactile stimulation with a mirror, acquired simultaneously with EEG in the original study. It includes 87 continuous-wave fNIRS recordings (28 channels, 760/850 nm, about 5 Hz) with event markers, converted to BIDS-NIRS in SNIRF format. Only the fNIRS data were converted; the simultaneous EEG is not part of this deposit. The data support research on neurophysiological markers of the mirror visual feedback illusion.",
-  "methods_description": "Continuous-wave fNIRS (760 and 850 nm, 28 channels, 5-6 Hz) was recorded simultaneously with 21-channel EEG (250 Hz) during hand movement, mirror-based and tactile stimulation tasks. Raw intensity tables were converted to SNIRF 1.1 without filtering or resampling, and event markers were converted to events.tsv.",
+  "description": "fNIRS recordings from 29 healthy participants performing hand movements and receiving tactile stimulation in a mirror visual feedback paradigm. The source study recorded fNIRS and EEG simultaneously, but this BIDS deposit contains only the fNIRS data. It has 87 recordings (about 7 hours) with 28 fNIRS channels at 760 and 850 nm, sampled at roughly 5 Hz, and is organized in BIDS-NIRS (SNIRF) format. It supports research on neurophysiological markers of the mirror-induced illusion.",
+  "methods_description": "Continuous-wave fNIRS (28 channels, 760/850 nm, about 5 Hz) was recorded simultaneously with EEG (21 channels, 250 Hz) during three tasks: hand movements (move), a two-hand condition (2h), and tactile stimulation (stim) with a mirror. Only the fNIRS recordings are included in this BIDS deposit; the EEG data are not converted and remain in the original source release. Event markers were converted to BIDS events. Raw intensities were stored unchanged as CW amplitude in SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,16 +23,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "simultaneous EEG-fNIRS (source study)"
     },
     {
       "term": "mirror visual feedback"
     },
     {
-      "term": "tactile stimulation"
+      "term": "hand movement"
     },
     {
-      "term": "hand movement"
+      "term": "tactile stimulation"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -54,7 +57,7 @@
     {
       "identifier": "10.24075/brsmu.2025.052",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.35179861.v1",
@@ -81,5 +84,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "c43f3576ad9327c6c6de00f2d31f70818b5371ffc8adb0743cc9d477891cc3fb"
+  "source_hash": "0dd1a27ec225e28061852bd84de71f858813afeb707c422cd383db3cc567463a"
 }
