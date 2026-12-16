@@ -8,7 +8,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Citation and contact
 
-Olesya A. Mokienko, Mikhail R. Isaev, Ekaterina D. Shagina, Anna A. Soloveva, Valeria Yu. Ratnikova, Vladimir A. Kataitsev, Pavel D. Bobrov. "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror". https://www.nitrc.org/frs/?group_id=1748. This deposit is a signal-identical BIDS conversion of that release.
+Olesya A. Mokienko, Mikhail R. Isaev, Ekaterina D. Shagina, Anna A. Soloveva, Valeria Yu. Ratnikova, Vladimir A. Kataitsev, Pavel D. Bobrov. "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror". https://www.nitrc.org/frs/?group_id=1748. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -26,7 +26,7 @@ Olesya A. Mokienko, Mikhail R. Isaev, Ekaterina D. Shagina, Anna A. Soloveva, Va
 
 ## At a glance
 
-- 29 participant(s); 87 SNIRF recording(s); task(s): 2h, move, stim; sampling 4.99436 Hz (conversion is signal-identical; details in Conversion below).
+- 29 participant(s); 87 SNIRF recording(s); task(s): 2h, move, stim; sampling 4.99436 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
