@@ -8,9 +8,9 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Field name of the MATLAB motion marker."
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Marker amplitude in the converted SNIRF stimulus group."
   }
 }

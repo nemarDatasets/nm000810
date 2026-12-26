@@ -45,8 +45,8 @@ import zipfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-R5 = '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'
-R6 = '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104'
+R5 = './fnirs500-20261103'
+R6 = './fnirs-bids-20261104'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -718,8 +718,6 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     for b in ('gate_report.json', 'conversion_report.json', 'validator.json'):
         if os.path.exists(f'{cd}/{b}'):
             code_files.append((f'code/review/conv_{b}', f'{cd}/{b}'))
-    if os.path.exists(f'{cd}/subject_map.tsv'):   # source code -> BIDS label: sourcedata context only
-        wfile(files_dir, 'sourcedata/subject_map.tsv', open(f'{cd}/subject_map.tsv', encoding='utf-8').read())
     for b in ('REVIEW_PASS', 'GATE', 'VERIFY_OK'):
         if os.path.exists(f'{W}/{b}'):
             code_files.append((f'code/review/{b}.txt', f'{W}/{b}'))
@@ -845,12 +843,9 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
         entry.append('  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.')
         if rep.get('name_changed'):
             entry.append(f'  - Name changed to "{rep["name_changed"][1]}" (was "{rep["name_changed"][0]}").')
-        if show(tree, base, 'code/review/conv_subject_map.tsv') is not None and os.path.exists(f'{cd}/subject_map.tsv'):
-            entry.append('  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).')
         if files_tree:
             entry.append('  - code/review/ and code/qc/ rebuilt from the corrected tree; review/load-check files of the earlier tree that '
-                         'named release participant codes removed from code/ (the source-code to label mapping is kept only in '
-                         'sourcedata/subject_map.tsv).')
+                         'named release participant codes removed from code/.')
         if not rep.get('amend_readded') and not rep.get('amend_removed'):
             entry[1] = f'  - sourcedata/{srcname}/ unchanged ({rep["sourcedata_files"]} files).'
     if changes:
@@ -1087,8 +1082,8 @@ def commit(pid, stage, tree, base, message):
             raise SystemExit(f'hardlink check failed: {key}')
         linked += 1
     env = {'GIT_INDEX_FILE': os.path.join(stage, 'index.tmp'), 'GIT_AUTHOR_NAME': 'Bruno Aristimunha',
-           'GIT_AUTHOR_EMAIL': 'b.aristimunha@gmail.com', 'GIT_COMMITTER_NAME': 'Bruno Aristimunha',
-           'GIT_COMMITTER_EMAIL': 'b.aristimunha@gmail.com'}
+           'GIT_AUTHOR_EMAIL': 'contact-omitted', 'GIT_COMMITTER_NAME': 'Bruno Aristimunha',
+           'GIT_COMMITTER_EMAIL': 'contact-omitted'}
     if os.path.exists(env['GIT_INDEX_FILE']):
         os.remove(env['GIT_INDEX_FILE'])
     git(tree, 'read-tree', base, env=env)

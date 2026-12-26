@@ -2,21 +2,14 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
-  "description": "A dataset of fNIRS recordings from 29 healthy participants performing hand movements and receiving tactile stimulation in a mirror visual feedback setting. The original release was recorded simultaneously with EEG, but this BIDS-NIRS (SNIRF) copy contains only the fNIRS data: 28 channels at 760 and 850 nm (about 5-6 Hz sampling) across the tasks 2h, move, and stim. The EEG and accelerometer recordings are not converted and remain available from the source repository. The dataset supports study of neurophysiological markers of the mirror-induced illusion.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 28 channels at 760 and 850 nm and a sampling rate of 5-6 Hz. The original release also contains simultaneous 21-channel EEG (250 Hz) and accelerometer data, which are not included in this converted dataset. Participants performed hand movements (fist, palm, table) and received sharp and soft tactile stimulation with a mirror. Event markers were converted to BIDS events. The raw intensity tables were converted to SNIRF without filtering or resampling.",
+  "description": "This BIDS-NIRS derivative contains 87 continuous fNIRS recordings from 29 of the 30 healthy participants in the mirror feedback study. It includes light intensities after upstream time interpolation. The SNIRF files contain no EEG or accelerometry.",
+  "methods_description": "The CortiVision Photon Cap C20 recorded 28 optical channels at two wavelengths. The study team reports linear interpolation to about 5 Hz. The conversion preserved the released time vectors and intensities at 760 and 850 nm.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
-    "n/a": {},
-    "Olesya A. Mokienko": {},
-    "Mikhail R. Isaev": {
+    "Mikhail R Isaev": {
       "orcid": "0000-0002-3907-5056"
-    },
-    "Ekaterina D. Shagina": {},
-    "Anna A. Soloveva": {},
-    "Valeria Yu. Ratnikova": {},
-    "Vladimir A. Kataitsev": {},
-    "Pavel D. Bobrov": {}
+    }
   },
   "keywords": [
     {
@@ -63,9 +56,6 @@
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
-  ],
-  "sizes": [
-    "573 MB (177 files)"
   ],
   "formats": [
     ".html",

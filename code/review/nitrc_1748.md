@@ -3,7 +3,7 @@ VERDICT: FIX
 # QA review: nitrc_1748 (lane 7, rv_02, 2026-11-05)
 
 ## Summary
-The arrays reader converted MATLAB `fNIRS` structs to SNIRF: 87 files, 29 subjects (Subject4 is EEG-only and skipped), wl1/wl2 = 760/850 nm raw
+The arrays reader converted MATLAB `fNIRS` structs to SNIRF: 87 files, 29 subjects (one participant is EEG-only and skipped), wl1/wl2 = 760/850 nm raw
 intensity, per-file time vector. The signal path is exact. Two P1 event errors are fixable in the config:
 (1) motion_marker indices are 1-based (MATLAB), but they were read 0-based, so every onset is one sample (about 0.2 s) late;
 (2) the 2h/move files carry `fist`, `palm` and `table` markers that are not converted. The gate counts events with the same config, so it cannot
@@ -90,7 +90,7 @@ detect either error. Metadata (Name, README description) contains scraped web-pa
  },
  "table_note": "MATLAB struct fNIRS per file (data.zip!Subject<k>_<condition>.mat): wl1 / wl2 (time x 28 raw intensity), time vector fNIRS.time, fNIRS.samplerate (5-6 Hz, per file), montage.chan_lab (28 10-5 labels), motion_marker.<start,fist,palm,table,end> (2h/move) or <start,end,sharp_*,soft_*> (stim) sample indices. wl1 = 760 nm and wl2 = 850 nm from the release's Code.zip CalculateWlToHb_3.m: \"dpf1=6.2966; %DPF for 760 nm\", \"dpf2=5.23433; %DPF for 850 nm\"; ReadSegments.m requires 'wl1', 'wl2', 'samplerate', 'motion_marker' and validates samplerate positive.",
  "known_gaps": [
-  "files without fNIRS (fNIRS.samplerate == 0; make_nirs_figures.m: \"if ~isfield(data, 'fNIRS') || data.fNIRS.samplerate == 0\" skips them; 'create_files also produces EEG-only files') are not converted (Subject4)",
+  "files without fNIRS (fNIRS.samplerate == 0; make_nirs_figures.m: \"if ~isfield(data, 'fNIRS') || data.fNIRS.samplerate == 0\" skips them; 'create_files also produces EEG-only files') are not converted (one participant)",
   "the channel -> source/detector pairing is not listed; the source has 2-D layout positions (montage src_pos/det_pos/chan_pos) and 10-5 labels (10 sources, 10 detectors, 28 channels) that are not converted: source/detector indices are the channel numbers 1-28",
   "motion_marker values are MATLAB (1-based) sample indices; onset = fNIRS.time at index-1, relative to the first sample (checked against the simultaneous EEG.motion_marker times)",
   "fNIRS.evt_sample (trigger sample list), the EEG struct (21 ch, 250 Hz) and the accelerometer (fNIRS.acc) are not converted; signal unit not stated -> n/a"

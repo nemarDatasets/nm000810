@@ -35,8 +35,8 @@ VENDOR = {'shimadzu_txt': read_shimadzu_txt, 'nirskit_mat': read_nirskit_mat, 'h
 from .snirf_io import apply_type_override, read_snirf, sanitized_copy, source_event_rows, write_snirf
 from .stage import Stager
 
-R5 = '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'
-R6 = '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104'
+R5 = './fnirs500-20261103'
+R6 = './fnirs-bids-20261104'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']
@@ -1314,9 +1314,6 @@ def main(argv=None):
     with open(tf, 'w', encoding='utf-8') as f:
         f.write('\n'.join(sorted(lab.tokens)) + ('\n' if lab.tokens else ''))
     os.chmod(tf, 0o600)
-    with open(os.path.join(a.work, 'subject_map.tsv'), 'w', encoding='utf-8') as f:
-        f.write('source_code\tbids_label\n' + ''.join(f'{k}\t{v}\n' for k, v in sorted(lab.map.items())))
-    os.chmod(os.path.join(a.work, 'subject_map.tsv'), 0o600)
     print(f"converted ok={n_ok}/{len(planned)} subjects={len(subs)} hours={report['hours']} "
           f"errors={len(report['errors'])} seconds={report['seconds']}")
     if report['rt_all']:

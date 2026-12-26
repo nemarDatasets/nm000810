@@ -1,7 +1,7 @@
 {
  "cid": ":nitrc:1748",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/nitrc_1748",
+ "target_dir": "./fnirs500-20261103/data/nitrc_1748",
  "time": "2026-11-04T13:54:25Z",
  "recordings": [
   {

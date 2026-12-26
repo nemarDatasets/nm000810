@@ -1,19 +1,5 @@
-# sourcedata of this NEMAR copy
+# NITRC source archives
 
-## other_nitrc_1748/: the original release, exactly as downloaded
+The conversion used NITRC group 1748, https://www.nitrc.org/frs/?group_id=1748, retrieved on 2026-11-03. The project lists Creative Commons Attribution. The matching fNIRS intensity and time arrays are available under CC-BY-4.0 from Figshare v1 at https://doi.org/10.6084/m9.figshare.35179861.v1.
 
-- Source: other :nitrc:1748, URL https://www.nitrc.org/frs/?group_id=1748
-- Title (repository metadata): Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror
-- Retrieved: 2026-11-03T23:52:22Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: 'Attribution', with no version (NITRC project page, License field, category 'Creative Commons License'; read 2026-11-13); declared here as CC-BY-4.0; see LICENCE-source.txt.
-- Files: 2 of 2 original files (454,213,960 of 454,213,960 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: other_nitrc_1748/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 2}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 2 files) are not part of the release and are not included.
-
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: other_nitrc_1748/EXCLUDED.tsv.
-- Dates and times: 0 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
+The two NITRC archives in `other_nitrc_1748/` total 454,213,960 bytes. The manifest records their SHA-256 and MD5 checksums. The data archive holds 90 MATLAB files. The conversion used the 87 with usable fNIRS data. See `coverage.tsv` for aggregate counts. The archives and the converted SNIRF files have different contents and screening coverage.

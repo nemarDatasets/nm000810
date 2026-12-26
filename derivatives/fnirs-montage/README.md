@@ -1,6 +1,6 @@
 # fnirs-montage derivative of nm000810 (tier T7p: positions stated in the dataset's papers)
 
-The recordings of this dataset carry no optode positions. This derivative (geomd0_v35, base commit `b1ff708de9cda9c0dc7374472fcc1fad02d7ab20`, refs/remotes/origin/main of the paper-lane clone) records what the dataset's papers state about its montage, read in the paper round of 11-12 Nov 2026 (evidence file `nm000810.json`, miner A, schema paper_montage_evidence_v1). Raw files are not modified.
+The converted SNIRF recordings lack physical optode positions. This derivative (geomd0_v35, base commit `b1ff708de9cda9c0dc7374472fcc1fad02d7ab20`, refs/remotes/origin/main of the paper-lane clone) records what the dataset's papers state about its montage, read in the paper round of 11-12 Nov 2026 (evidence file `nm000810.json`, miner A, schema paper_montage_evidence_v1). Raw files are not modified.
 
 ## What is written
 
@@ -11,7 +11,7 @@ The recordings of this dataset carry no optode positions. This derivative (geomd
 ## Numbering
 
 - Tie between the paper's optode/channel numbers and the deposit's S/D indices: **explicit_in_deposit** (evidence file), counts agree with the deposit: True.
-- Notes of the evidence file: Paper found by search (deposit has no paper link): Bulletin of RSMU 2025, 30 healthy volunteers, NIRS recordings of 29 available (deposit: 29 subjects), mirror-feedback hand-movement/tactile blocks, CortiVision Photon Cap C20 10x10; the NITRC dataset DOI 10.25790/bml0cm.202 names the same authors' dataset. The paper's 28 channel labels (E1) are in the same order as the source files' fNIRS.montage.chan_lab (E2), and the deposit's S<k>_D<k> are channel k in that order (README), so channel k = label k. Labels are channel positions (10-5 points between optodes), not optode positions; source/detect
+- Notes of the evidence file: Paper found by search (the earlier revision lacked a paper link): Bulletin of RSMU 2025, 30 healthy volunteers, NIRS recordings of 29 available (deposit: 29 subjects), mirror-feedback hand-movement/tactile blocks, CortiVision Photon Cap C20 10x10; the NITRC dataset DOI 10.25790/bml0cm.202 names the same authors' dataset. The paper's 28 channel labels (E1) are in the same order as the source files' fNIRS.montage.chan_lab (E2), and the deposit's S<k>_D<k> are channel k in that order (README), so channel k = label k. Labels are channel positions (10-5 points between optodes), not optode positions; source/detect
 
 ## Papers
 

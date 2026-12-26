@@ -1,0 +1,31 @@
+# Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror
+
+This BIDS-NIRS derivative contains 87 continuous fNIRS recordings from 29 of the 30 healthy participants in the mirror feedback study. It includes light intensities after upstream time interpolation. The SNIRF files contain no EEG or accelerometry.
+
+## Source
+
+Mikhail R Isaev, Figshare v1, https://doi.org/10.6084/m9.figshare.35179861.v1 (CC-BY-4.0 per the versioned DataCite record). The original conversion used the MATLAB release from [NITRC](https://www.nitrc.org/frs/?group_id=1748), which lists Creative Commons Attribution. Both wavelength arrays and the time vectors match across all 87 usable recordings in the NITRC and Figshare MATLAB archives.
+
+## Scope and tasks
+
+Of 90 MATLAB files, 87 contain usable fNIRS measurements. The [study paper](https://doi.org/10.24075/brsmu.2025.052) reports loss of one participant’s NIRS recording. The three files for that participant yielded no fNIRS runs. The original MATLAB and code archives remain under `sourcedata/other_nitrc_1748/`. EEG, accelerometry and the separate trigger sample list were omitted from the SNIRF conversion.
+
+Each participant in `participants.tsv` has one run of each task.
+
+- `task-2h` covers synchronous movements of both hands without a mirror.
+- `task-move` covers single-hand movements with mirror feedback.
+- `task-stim` covers tactile stimulation with mirror feedback.
+
+For the two mirror tasks, `acq-lh` and `acq-rh` denote the left and right active hand conditions. The 87 event tables contain 8,967 markers. Onsets use the time at each one-based MATLAB motion marker index relative to the first sample. Movement markers include fist, palm and table. Tactile markers distinguish sharp and soft stimulation.
+
+## Acquisition and conversion
+
+The CortiVision Photon Cap C20 recorded 28 optical channels at two wavelengths. The study team reports linear interpolation to about 5 Hz. The conversion preserved the released time vectors and intensities at 760 and 850 nm. Sampling frequencies in the sidecars range from 3.99219 to 6.00498 Hz. Total duration is approximately 7.0624 hours. Each file contains 56 continuous-wave amplitude channels with unspecified units. The paper describes ten physical sources and ten detectors. The conversion uses 28 numbered source and detector pairs as channel indices because the physical pairing was unavailable. These indices do not identify physical optodes. Coordinates are unavailable in the SNIRF files. The montage derivative records channel labels from the paper.
+
+The conversion scripts are in `code/conversion/`. Earlier checks under `code/review/`, `code/qc/` and `code/paper_match/` describe previous revisions. See `derivatives/neuralreport/report.html` for the fNIRS quality report.
+
+## Ethics
+
+[Mokienko et al. (2025), Compliance with ethical standards](https://vestnik.rsmu.press/archive/2025/5/11/abstract?lang=en)
+
+> the study was approved by the Ethics Committee of the Institute of Clinical Psychology and Social Work, Pirogov Russian National Research Medical University (protocol No. 28 dated 23 October 2024). All subjects signed the informed consent to take part in the study.

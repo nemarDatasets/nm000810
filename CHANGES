@@ -1,20 +1,24 @@
-1.0.17 2026-12-15
+1.0.18	2026-12-26
+  - Retain the exact study title and NITRC reference. Verify Figshare v1 (10.6084/m9.figshare.35179861.v1), credit its creator and quote the study approval and consent.
+  - Document the fNIRS subset, upstream interpolation, task labels, device and channel indexing. Replace participant mapping with aggregate scope and sanitize archived scripts. Refresh the NeuralReport quality report.
+
+1.0.17	2026-12-15
   - Verified BIDS metadata and updated CHANGES date for publication.
 
-1.0.16 2026-12-15
+1.0.16	2026-12-15
   - Update metadata date.
 
-1.0.15 2026-12-06
+1.0.15	2026-12-06
   - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
   - generated factual overview section from dataset metadata.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
-1.0.14 2026-12-02
+1.0.14	2026-12-02
   - dataset_description.json & README: stripped NITRC browser page furniture from Name (set to "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror"), pinned author Figshare CC-BY-4.0 dataset DOI 10.6084/m9.figshare.35179861.v1 in SourceDatasets while retaining NITRC URL in ReferencesAndLinks.
   - README, sourcedata/README, code/README, code/qc/README: removed private-copy and no-licence boilerplate, updated version labels to 1.0.14, and removed stale QC PNG mentions.
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
-1.0.13 2026-12-02
+1.0.13	2026-12-02
   - Enrichment: Name 'Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror' -> author title.
   - Enrichment: HowToAcknowledge citation.
   - Enrichment: README citation section.
@@ -23,7 +27,7 @@
   - Enrichment: removed 3 doc/image files.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
-1.0.12 2026-11-28
+1.0.12	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.11

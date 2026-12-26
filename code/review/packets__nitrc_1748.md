@@ -1,9 +1,9 @@
 # Review packet: nitrc_1748
 
 - cid: :nitrc:1748 | family: table | census format: generic:mat | device: unknown | licence: unknown | census hours 7.06 | census participants 30
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/nitrc_1748/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids (commit 7c18783a3b)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids/configs/nitrc_1748.json
+- BIDS tree: ./fnirs-bids-20261104/work/nitrc_1748/bids
+- converter snapshot: ./fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids (commit 7c18783a3b)
+- dataset config: ./fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids/configs/nitrc_1748.json
 
 ## Gate report
 ```json
@@ -214,7 +214,7 @@ NITRC: Dataset of NIRS+EEG recordings from healthy subjects performing hand move
 
 - no associated paper identified.
 - no licence stated by the source.
-- files without fNIRS (fNIRS.samplerate == 0; make_nirs_figures.m: "if ~isfield(data, 'fNIRS') || data.fNIRS.samplerate == 0" skips them; 'create_files also produces EEG-only files') are not converted (Subject4).
+- files without fNIRS (fNIRS.samplerate == 0; make_nirs_figures.m: "if ~isfield(data, 'fNIRS') || data.fNIRS.samplerate == 0" skips them; 'create_files also produces EEG-only files') are not converted (one participant).
 - the channel -> source/detector pairing is not listed; the source has 2-D layout positions (montage src_pos/det_pos/chan_pos) and 10-5 labels (10 sources, 10 detectors, 28 channels) that are not converted: source/detector indices are the channel numbers 1-28.
 - motion_marker values are MATLAB (1-based) sample indices; onset = fNIRS.time at index-1, relative to the first sample (checked against the simultaneous EEG.motion_marker times).
 - fNIRS.evt_sample (trigger sample list), the EEG struct (21 ch, 250 Hz) and the accelerometer (fNIRS.acc) are not converted; signal unit not stated -> n/a.
