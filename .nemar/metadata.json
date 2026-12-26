@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
-  "description": "A BIDS-NIRS derivative containing 87 continuous fNIRS recordings from 29 of 30 healthy participants in a mirror visual feedback study. Participants performed bimanual movements, single-hand movements with mirror feedback, and received tactile stimulation with mirror feedback. Light intensities at 760 and 850 nm are provided after upstream time interpolation, with event markers for movement and tactile stimulation types.",
-  "methods_description": "Data were recorded with a CortiVision Photon Cap C20 (28 optical channels, two wavelengths: 760 and 850 nm) and linearly interpolated to about 5 Hz upstream. Three tasks were performed per participant: bimanual movement without a mirror, single-hand movement with mirror feedback, and tactile stimulation with mirror feedback. The original MATLAB intensity arrays and motion markers were converted to SNIRF/BIDS-NIRS.",
+  "description": "A BIDS-NIRS derivative containing 87 continuous fNIRS recordings from 29 of 30 healthy participants in a mirror visual feedback study. Participants performed bimanual and single-hand movements, or received tactile stimulation, with mirror feedback. Light intensities at 760 and 850 nm were recorded with a 28-channel cap and converted to SNIRF after upstream time interpolation, with event markers for movements and stimulation.",
+  "methods_description": "fNIRS was recorded with a CortiVision Photon Cap C20 (28 optical channels, two wavelengths: 760 and 850 nm), with linear interpolation to about 5 Hz. Three tasks were used: synchronous movements of both hands without a mirror, single-hand movements with mirror feedback, and tactile stimulation with mirror feedback. Events were marked from video frames.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,6 +16,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "mirror visual feedback"
     },
     {
@@ -25,14 +28,9 @@
       "term": "tactile stimulation"
     },
     {
-      "term": "Touch Perception",
+      "term": "Touch",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014110"
     }
   ],
   "related_identifiers": [
@@ -49,7 +47,7 @@
     {
       "identifier": "10.24075/brsmu.2025.052",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.6084/m9.figshare.35179861.v1",
@@ -77,5 +75,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "35dd7293bf36ecaea8bcce22d02530c7f166d6cab3af1fc0f0de3b94021f60c1"
+  "source_hash": "8703a726cb5d0dba2f88564bebf2a3b53d387f181ff9bed8faf5a47c16a21de4"
 }
