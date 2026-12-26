@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
-  "description": "This BIDS-NIRS derivative contains 87 continuous fNIRS recordings from 29 of the 30 healthy participants in the mirror feedback study. It includes light intensities after upstream time interpolation. The SNIRF files contain no EEG or accelerometry.",
-  "methods_description": "The CortiVision Photon Cap C20 recorded 28 optical channels at two wavelengths. The study team reports linear interpolation to about 5 Hz. The conversion preserved the released time vectors and intensities at 760 and 850 nm.",
+  "description": "A BIDS-NIRS derivative containing 87 continuous fNIRS recordings from 29 healthy participants in a mirror visual feedback study. Participants performed bilateral hand movements, single-hand movements with mirror feedback, and received tactile stimulation with mirror feedback. The files contain light intensities at 760 and 850 nm after upstream time interpolation, together with event markers for movement and tactile stimulation types.",
+  "methods_description": "Data were recorded with a CortiVision Photon Cap C20 (28 optical channels, two wavelengths: 760 and 850 nm) and linearly interpolated upstream to about 5 Hz. Each participant completed one run of each of three tasks: synchronous two-hand movement without a mirror, single-hand movement with mirror feedback, and tactile stimulation with mirror feedback. MATLAB intensity arrays and motion markers were converted to SNIRF/BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,13 +16,21 @@
       "term": "fNIRS"
     },
     {
+      "term": "EEG"
+    },
+    {
       "term": "mirror visual feedback"
+    },
+    {
+      "term": "hand movement"
     },
     {
       "term": "tactile stimulation"
     },
     {
-      "term": "hand movement"
+      "term": "Touch Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -69,5 +77,8 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "11560f508e242fac5a0c54b420df6bddfb70c52fa40499eca4b71c7fe8ecc404"
+  "sizes": [
+    "1018 MB (267 files)"
+  ],
+  "source_hash": "24ba8c6d492ab90dccc8220d87c6ba52de6d0f80d3270818dd413c77028512ba"
 }
