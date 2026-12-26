@@ -1,3 +1,6 @@
+1.0.19	2026-12-26
+  - Clarify the fNIRS-only file layout, replace obsolete paper checks with source references, retain the conversion inventory and remove workstation paths.
+
 1.0.18	2026-12-26
   - Retain the exact study title and NITRC reference. Verify Figshare v1 (10.6084/m9.figshare.35179861.v1), credit its creator and quote the study approval and consent.
   - Document the fNIRS subset, upstream interpolation, task labels, device and channel indexing. Replace participant mapping with aggregate scope and sanitize archived scripts. Refresh the NeuralReport quality report.

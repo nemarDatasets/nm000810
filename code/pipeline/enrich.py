@@ -732,7 +732,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
             m2.pop(k, None)
         m2['recordings'] = [{k: v for k, v in r.items() if k != 'meta'} for r in meas.get('recordings', [])]
         m2['_enrich_note'] = 'fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter'
-        wfile(files_dir, 'code/conversion/inputs/census_measure.json', json.dumps(m2, indent=1))
+        wfile(files_dir, 'code/conversion/inputs/recordings.json', json.dumps(m2, indent=1))
     wfile(files_dir, 'code/conversion/inputs/plan_row.json', json.dumps(plan, indent=1))
     wfile(files_dir, 'code/conversion/inputs/census_row.json', json.dumps(row, indent=1))
     wfile(files_dir, 'code/conversion/run.sh', RUN_SH.format(pid=pid, commit=conv_commit, srcname=srcname, src=src))
@@ -767,7 +767,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
             left.append((tp, sorted(bad)))
             continue
         wfile(files_dir, tp, txt)
-    for tp in ('code/conversion/inputs/census_measure.json', 'code/conversion/inputs/plan_row.json', 'code/conversion/inputs/census_row.json'):
+    for tp in ('code/conversion/inputs/recordings.json', 'code/conversion/inputs/plan_row.json', 'code/conversion/inputs/census_row.json'):
         fp = os.path.join(files_dir, tp)
         if os.path.exists(fp):
             bad = screen_generated(open(fp, encoding='utf-8').read(), ctokens)
@@ -1023,7 +1023,7 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+meas = reroot(json.load(open(os.path.join(a.inputs, 'recordings.json'))))
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

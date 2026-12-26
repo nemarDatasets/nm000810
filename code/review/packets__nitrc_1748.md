@@ -1,7 +1,7 @@
 # Review packet: nitrc_1748
 
 - cid: :nitrc:1748 | family: table | census format: generic:mat | device: unknown | licence: unknown | census hours 7.06 | census participants 30
-- BIDS tree: ./fnirs-bids-20261104/work/nitrc_1748/bids
+- BIDS tree: .
 - converter snapshot: ./fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids (commit 7c18783a3b)
 - dataset config: ./fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids/configs/nitrc_1748.json
 

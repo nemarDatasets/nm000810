@@ -1,7 +1,7 @@
 {
  "id": "nitrc_1748",
  "qc_version": "qc-1",
- "tree": "./fnirs-bids-20261104/work/nitrc_1748/bids",
+ "tree": ".",
  "n_recordings": 87,
  "n_read": 87,
  "read_errors": [],
