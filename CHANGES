@@ -1,3 +1,6 @@
+1.0.21	2026-12-26
+  - Define each movement and tactile marker in the task event dictionaries using the study methods. Document marker counts, source selection and duration calculations in the README.
+
 1.0.20	2026-12-26
   - Correct relative paths in the archived pipeline script and describe the scope of the bundled code.
 

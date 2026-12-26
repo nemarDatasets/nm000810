@@ -8,7 +8,15 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Field name of the MATLAB motion marker."
+    "Description": "Field name of the MATLAB motion marker.",
+    "Levels": {
+      "start": "The experimenter's hand begins to move.",
+      "sharp_start": "First contact with the hard object.",
+      "sharp_end": "Last contact with the hard object ends.",
+      "soft_start": "The brush touches the hand.",
+      "soft_end": "The brush leaves the hand.",
+      "end": "The experimenter's hand stops moving."
+    }
   },
   "value": {
     "Description": "Marker amplitude in the converted SNIRF stimulus group."

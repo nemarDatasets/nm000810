@@ -8,7 +8,14 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Field name of the MATLAB motion marker."
+    "Description": "Field name of the MATLAB motion marker.",
+    "Levels": {
+      "start": "Movement begins.",
+      "fist": "The hand closes fully into a fist.",
+      "palm": "The palm opens fully.",
+      "table": "The palm touches the table.",
+      "end": "Movement stops."
+    }
   },
   "value": {
     "Description": "Marker amplitude in the converted SNIRF stimulus group."
