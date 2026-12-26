@@ -32,3 +32,10 @@ The conversion scripts are in `code/conversion/`. Earlier checks under `code/rev
 [Mokienko et al. (2025), Compliance with ethical standards](https://vestnik.rsmu.press/archive/2025/5/11/abstract?lang=en)
 
 > the study was approved by the Ethics Committee of the Institute of Clinical Psychology and Social Work, Pirogov Russian National Research Medical University (protocol No. 28 dated 23 October 2024). All subjects signed the informed consent to take part in the study.
+
+## Channel Quality Notes
+
+Twelve flat channel records across 9 recordings were marked `status="bad"` (`status_description="flat signal across recording"`) in their respective `*_channels.tsv` tables:
+- `sub-08`: channel 48 across all 3 tasks
+- `sub-13`: channels 8 and 12 across all 3 tasks
+- `sub-19`: channel 54 across all 3 tasks

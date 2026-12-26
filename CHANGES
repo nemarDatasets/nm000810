@@ -1,3 +1,6 @@
+1.0.22 2026-12-26
+	- Marked 12 flat channel records bad in *_channels.tsv across 9 recordings (sub-08 ch48, sub-13 ch8/12, sub-19 ch54 across all 3 tasks) and documented them in README.
+
 1.0.21	2026-12-26
   - Define each movement and tactile marker in the task event dictionaries using the study methods. Document marker counts, source selection and duration calculations in the README.
 
