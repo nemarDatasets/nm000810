@@ -1,3 +1,6 @@
+1.0.23 2026-12-26
+	- Marked 2 additional flat/partial-flat channel(s) bad in *_channels.tsv (sub-06 stim rh, sub-13 stim lh) and documented in README.md.
+
 1.0.22 2026-12-26
 	- Marked 12 flat channel records bad in *_channels.tsv across 9 recordings (sub-08 ch48, sub-13 ch8/12, sub-19 ch54 across all 3 tasks) and documented them in README.
 

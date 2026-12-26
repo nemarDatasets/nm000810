@@ -39,3 +39,5 @@ Twelve flat channel records across 9 recordings were marked `status="bad"` (`sta
 - `sub-08`: channel 48 across all 3 tasks
 - `sub-13`: channels 8 and 12 across all 3 tasks
 - `sub-19`: channel 54 across all 3 tasks
+- Additional flat/partial-flat channel marked bad: `sub-06/nirs/sub-06_task-stim_acq-rh_channels.tsv#48(S24_D24`
+- Additional flat/partial-flat channel marked bad: `sub-13/nirs/sub-13_task-stim_acq-lh_channels.tsv#18(S9_D9`
