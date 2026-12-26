@@ -8,7 +8,6 @@ Mikhail R Isaev, Figshare v1, https://doi.org/10.6084/m9.figshare.35179861.v1 (C
 
 ## Scope and tasks
 
-Of 90 MATLAB files, 87 contain usable fNIRS measurements. The [study paper](https://doi.org/10.24075/brsmu.2025.052) reports loss of one participant’s NIRS recording. The three files for that participant yielded no fNIRS runs. The original MATLAB and code archives remain under `sourcedata/other_nitrc_1748/`. EEG, accelerometry and the separate trigger sample list were omitted from the SNIRF conversion.
 
 Each participant in `participants.tsv` has one run of each task.
 
