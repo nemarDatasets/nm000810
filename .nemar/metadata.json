@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
-  "description": "A BIDS-NIRS derivative containing 87 continuous fNIRS recordings from 29 healthy participants in a mirror visual feedback study. Participants performed synchronous bimanual movements, single-hand movements with mirror feedback, and received tactile stimulation with mirror feedback. Data include light intensities at 760 and 850 nm after upstream time interpolation, with event markers for movement and stimulation.",
-  "methods_description": "Recordings used the CortiVision Photon Cap C20 with 28 optical channels at two wavelengths (760 and 850 nm), linearly interpolated to about 5 Hz. Three tasks were performed per participant: bimanual movement without a mirror, single-hand movement with mirror feedback, and tactile stimulation with mirror feedback. Event markers were derived from motion markers on video frames and converted from MATLAB arrays to SNIRF/BIDS-NIRS.",
+  "description": "A BIDS-NIRS derivative containing 87 continuous fNIRS recordings from 29 of 30 healthy participants in a mirror visual feedback study. Participants performed bimanual and single-hand movements, or received tactile stimulation, with mirror feedback. Light intensities at 760 and 850 nm were recorded with a 28-channel cap and linearly interpolated to about 5 Hz, and are provided with event markers for movement and stimulation.",
+  "methods_description": "fNIRS was recorded with a CortiVision Photon Cap C20 (28 optical channels, two wavelengths, 760 and 850 nm), with upstream linear interpolation to about 5 Hz. Each participant completed three tasks: bimanual movement without a mirror, single-hand movement with mirror feedback, and tactile stimulation with mirror feedback. Motion markers were derived from marked video frames and converted from MATLAB arrays to SNIRF/BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,9 +14,6 @@
   "keywords": [
     {
       "term": "fNIRS"
-    },
-    {
-      "term": "EEG"
     },
     {
       "term": "mirror visual feedback"
@@ -32,6 +29,9 @@
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "healthy participants"
     }
   ],
   "related_identifiers": [
@@ -75,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "73a51d2b2fe2b0a4fa5f847be93eeba2d3d7c0e220f6bad0c13de4a7ca0cc198"
+  "source_hash": "eb871f1747929ec6ab33e4d7b9834041672c78e344cadb8b687cf1f4d5224054"
 }
