@@ -1,9 +1,9 @@
 # code/ of this NEMAR deposit
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit 7c18783a3b (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/nitrc_1748.json when one was used).
+- conversion/scripts/: a copy of the fnirs_bids converter adapted from commit 7c18783a3b (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/nitrc_1748.json when one was used).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
 - conversion/run.sh: re-runs the conversion from sourcedata/other_nitrc_1748/ into a new directory (python + requirements.txt).
-- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
+- pipeline/: gate, load-check, deposit, QC and enrich scripts from the original conversion. These historical scripts require the original external tools and workspace. Local paths and personal contact details have been removed.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.
 - processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.

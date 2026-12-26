@@ -1,3 +1,6 @@
+1.0.20	2026-12-26
+  - Correct relative paths in the archived pipeline script and describe the scope of the bundled code.
+
 1.0.19	2026-12-26
   - Clarify the fNIRS-only file layout, replace obsolete paper checks with source references, retain the conversion inventory and remove workstation paths.
 
@@ -67,7 +70,7 @@
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.2
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 61952e37fcc5; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match (Bruno 2026-11-08): the earlier paper comparison directory  (match.json: the facts-lane match made against commit 61952e37fcc5; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - No copy of the repository record added: the licence of the available copy (repository page (licence of the release)) does not allow redistribution; citation and short quotes only.
 
 1.0.1

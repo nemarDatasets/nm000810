@@ -1,35 +1,37 @@
 #!/usr/bin/env bash
 # fnirs_deposit.sh = copy of ieeg-nemar-20261005/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (Bruno 4 Nov 21:33 UTC:
-# convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir R6${JOB_ROOT}/<ID>
-# (WID passed to the shared upload wrapper as ../../fnirs-bids-20261104${JOB_ROOT}/<ID>), no conversion step (the tree was converted,
-# gated and reviewed before; requires R6${JOB_ROOT}/<ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
+# convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir R6/jobs/<ID>
+# (WID passed to the shared upload wrapper as ../../fnirs-bids-20261104/jobs/<ID>), no conversion step (the tree was converted,
+# gated and reviewed before; requires R6/jobs/<ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
 # SNIRF/HDF5 privacy screen (fnirs_bids.privacy with forbidden tokens), dedupe terms from the plan row, VERIFY_OK markers go to
 # R6/events (not the iEEG lane_events). Chain: re-gate -> dedupe -> live gate pre -> create -> mku1024 S3 upload with sha256
 # read-back -> nemar-cli finish -> live gate post -> verify -> full sha256 read-back -> VERIFY_OK.
 # Never files a publication request, never tags/releases/renames/changes visibility, deletes nothing. DRYRUN=1 stops after dedupe.
-# Usage: fnirs_deposit.sh <ID> <snapdir>   Status: R6${JOB_ROOT}/<ID>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
+# Usage: fnirs_deposit.sh <ID> <snapdir>   Status: R6/jobs/<ID>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
 set -uo pipefail
-JOB_ROOT=${JOB_ROOT:-./jobs}
-ROOT=./ieeg-nemar-20261005; cd $ROOT
-R6=./fnirs-bids-20261104
-ID=$1; SNAP=$2; WID=../../fnirs-bids-20261104${JOB_ROOT}/$ID; W=$R6${JOB_ROOT}/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
+BASE_DIR=${BASE_DIR:-$PWD}
+ROOT=$BASE_DIR/ieeg-nemar-20261005
+R6=$BASE_DIR/fnirs-bids-20261104
+JOB_ROOT=${JOB_ROOT:-$ROOT/jobs}
+cd "$ROOT" || exit 1
+ID=$1; SNAP=$2; WID=../../fnirs-bids-20261104/jobs/$ID; W=$R6/jobs/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
 # fb 05 Nov 03:15: own scratch dir for mku1024 per slot (slots of one deposit Job share /work; verify batches ${JOB_ROOT}/mk_vb_<n> collided -> readfail)
 export MK_WORK=${JOB_ROOT}/mkw_$ID; mkdir -p $MK_WORK
 [ "$(readlink -f $JOB_ROOT/$WID)" = "$(readlink -f $W)" ] || { echo "WID does not resolve to W"; exit 2; }
 PY=$ROOT/env/bin/python; H=$ROOT/harness
 SHORT=fnirs-$ID
-mapfile -t PL < <($PY - "$R6/plan/plan.tsv" "$ID" <<'PYP'
+mapfile -t PL < <($PY - "$R6/plan/plan.tsv" "$ID" "$BASE_DIR" <<'PYP'
 import csv,sys,re
 for r in csv.DictReader(open(sys.argv[1]),delimiter='\t'):
     if r['id']==sys.argv[2]:
-        c=list(csv.DictReader(open('./fnirs500-20261103/census/fnirs_datasets_papers.csv')))
+        c=list(csv.DictReader(open(f'{sys.argv[3]}/fnirs500-20261103/census/fnirs_datasets_papers.csv')))
         row=[x for x in c if x['cid']==r['cid']][0]
         doi=row['doi'] if row['doi']!='unknown' else ''
         idp=r['cid'].split(':',1)[-1]
         t=re.sub(r'\s+',' ',row['dataset_title']).strip()
         try:
             import json as _j
-            t=_j.load(open(f"./fnirs-bids-20261104${JOB_ROOT}/{sys.argv[2]}/bids/dataset_description.json"))['Name'].replace(' (fNIRS)','')
+            t=_j.load(open(f"{sys.argv[3]}/fnirs-bids-20261104/jobs/{sys.argv[2]}/bids/dataset_description.json"))['Name'].replace(' (fNIRS)','')
         except Exception: pass
         print((f"https://doi.org/{doi} " if doi else (row['url']+' '))+f"({row['repository']} {idp}, {t[:120]}; licence {row['licence']}: private copy, not for redistribution)")
         print(idp); print(doi or idp); print(t[:60])
@@ -72,7 +74,7 @@ source $H/laneM_env.sh >/dev/null 2>&1
 laneM_setup_home
 export PATH="$HOME/bin:$HOME/bin/bun/bin:$PATH"
 clean(){ grep -v -E "Update available|bun update|Run: bun|^─|───"; }
-# the pod mounts only the workspace: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); bpinto rbytes = group rbytes
+# the pod mounts only the workspace: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); workspace rbytes = group rbytes
 quota_free(){ $PY -c "import os;g='.';b=os.environ.get('HOME',g)
 try: q=int(os.getxattr(g,'ceph.quota.max_bytes')); u=int(os.getxattr(g,'ceph.dir.rbytes'))
 except Exception: q=219902325555200; u=int(os.getxattr(b,'ceph.dir.rbytes'))
@@ -123,7 +125,7 @@ say "tree files=$NF bytes=$SZ"
 # ---- duplicate check
 if [ $RESUME = 0 ]; then
 DUP=$D/dupcheck.txt; : > $DUP
-for f in $JOB_ROOT/*/NEMAR_ID $JOB_ROOT/*/*/NEMAR_ID $R6${JOB_ROOT}/*/NEMAR_ID; do dd=$(dirname $f); [ "$dd" = "$W" ] && continue
+for f in $JOB_ROOT/*/NEMAR_ID $JOB_ROOT/*/*/NEMAR_ID $R6/jobs/*/NEMAR_ID; do dd=$(dirname $f); [ "$dd" = "$W" ] && continue
   for s in "${TERMS[@]:0:3}"; do grep -qs -F "$s" $dd/bids/README $dd/bids/dataset_description.json && echo "WORKDIR_HIT $dd $(cat $f) term=$s" >> $DUP; done; done
 $PY - $D/nemar_api_datasets.json <<'PYX' || true
 import json,sys,time,urllib.request
