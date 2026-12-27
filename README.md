@@ -1,4 +1,4 @@
-# Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror
+# Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror (fNIRS subset)
 
 This fNIRS-only subset is a BIDS-NIRS derivative that contains 87 continuous fNIRS recordings from 29 of the 30 healthy participants in the mirror feedback study. It includes light intensities after upstream time interpolation. The SNIRF files contain no EEG or accelerometry.
 

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror",
+  "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror (fNIRS subset)",
   "description": "A BIDS-NIRS derivative containing 87 continuous fNIRS recordings from 29 of 30 healthy participants in a mirror visual feedback study. Participants performed bimanual and single-hand movements, or received tactile stimulation, with mirror feedback. Light intensities at 760 and 850 nm were recorded with a 28-channel cap and linearly interpolated to about 5 Hz, and are provided with event markers for movement and stimulation.",
   "methods_description": "fNIRS was recorded with a CortiVision Photon Cap C20 (28 optical channels, two wavelengths, 760 and 850 nm), with upstream linear interpolation to about 5 Hz. Each participant completed three tasks: bimanual movement without a mirror, single-hand movement with mirror feedback, and tactile stimulation with mirror feedback. Motion markers were derived from marked video frames and converted from MATLAB arrays to SNIRF/BIDS-NIRS.",
   "license": "CC-BY-4.0",
