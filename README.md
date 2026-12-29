@@ -2,6 +2,8 @@
 
 This fNIRS-only subset is a BIDS-NIRS derivative that contains 87 continuous fNIRS recordings from 29 of the 30 healthy participants in the mirror feedback study. It includes light intensities after upstream time interpolation. The SNIRF files contain no EEG or accelerometry.
 
+EEG (21 channels at 250 Hz) and accelerometer data were recorded at the same time as the fNIRS signals. They are in the same MATLAB files of the source release, but were not converted for this dataset. According to its DataCite record, the Figshare release named below holds the EEG and fNIRS data in MATLAB and BIDS format.
+
 ## Source
 
 Mikhail R Isaev, Figshare v1, https://doi.org/10.6084/m9.figshare.35179861.v1 (CC-BY-4.0 per the versioned DataCite record). The original conversion used the MATLAB release from [NITRC](https://www.nitrc.org/frs/?group_id=1748), which lists Creative Commons Attribution. The Figshare BIDS and code archives were not used for conversion. Both wavelength arrays and the time vectors match across all 87 usable recordings in the NITRC and Figshare MATLAB archives.
