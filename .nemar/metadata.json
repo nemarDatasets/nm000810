@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror (fNIRS subset)",
-  "description": "A BIDS-NIRS derivative containing 87 continuous fNIRS recordings from 29 of 30 healthy participants in a mirror visual feedback study. Participants performed bimanual hand movements, single-hand movements with mirror feedback, and received tactile stimulation with mirror feedback. The SNIRF files contain light intensities at 760 and 850 nm, with motion and stimulation event markers. Simultaneous EEG and accelerometer data exist in the source release but were not converted.",
-  "methods_description": "fNIRS was recorded with a CortiVision Photon Cap C20 (28 optical channels, two wavelengths, 760 and 850 nm), with upstream linear interpolation to about 5 Hz. Three tasks were performed: bimanual movement without a mirror, single-hand movement with mirror feedback, and tactile stimulation with mirror feedback. Events were derived from motion markers on video frames. The MATLAB intensity arrays and markers were converted to BIDS-NIRS (SNIRF).",
+  "description": "This dataset is a BIDS-NIRS derivative containing 87 continuous fNIRS recordings from 29 of 30 healthy participants in a mirror visual feedback study. The experiments were conducted by the study team of Mokienko et al. (2025, Bulletin of Russian State Medical University, doi:10.24075/brsmu.2025.052); the source data were deposited on Figshare by Mikhail R Isaev. Participants performed bimanual hand movements, single-hand movements with mirror feedback, and received tactile stimulation with mirror feedback. Light intensities at 760 and 850 nm were recorded with a 28-channel CortiVision Photon Cap and converted from the upstream MATLAB release, with event markers for movement and stimulation. EEG and accelerometer data were recorded in the source study but are not included in this fNIRS-only subset. Optode positions are empty in this version because the source montage was not included.",
+  "methods_description": "fNIRS was recorded with a CortiVision Photon Cap C20 (28 optical channels, two wavelengths: 760 and 850 nm), with upstream linear interpolation to about 5 Hz. Participants completed three tasks: bimanual movements without a mirror, single-hand movements with mirror feedback, and tactile stimulation (hard object or brush) with mirror feedback. Event markers were derived from video-frame annotation of movements. EEG and accelerometer data were recorded simultaneously but not converted for this subset.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,8 +26,16 @@
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "BIDS"
+    },
+    {
+      "term": "healthy participants"
+    },
+    {
+      "term": "illusion"
     }
   ],
   "related_identifiers": [
@@ -71,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "73b990804063c3b5a9d4bbb7bf8c8de6960aa2c150957d6f99fe54aee30b34f2"
+  "source_hash": "5a7ef246cfcce00d564f584dd629573be4bdc9c23537607957f6eef4836c7989"
 }
