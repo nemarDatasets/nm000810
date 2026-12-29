@@ -1,5 +1,6 @@
 1.0.24	2026-12-27
-  - README: states that EEG and accelerometer data were recorded at the same time and where to find them, and that the source files hold a montage (the README had called the positions unavailable). CHANGES shortened; the longer text is in the Git history. No recording changed.
+  - README: states that EEG and accelerometer data were recorded at the same time and where to find them, and that the source files hold a montage (the README had called the positions unavailable).
+  - derivatives/fnirs-montage/source_montage.tsv added by NEMAR: flat 10-5 scheme positions from the source files, with source-detector pairs derived by NEMAR. Descriptions in the 29 coordsystem.json files corrected. CHANGES shortened; the longer text is in the Git history. No recording changed.
   - "(fNIRS subset)" added to the Name, because the dataset holds only the fNIRS recordings.
 
 1.0.23 2026-12-26

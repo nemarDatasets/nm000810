@@ -8,6 +8,15 @@ The converted SNIRF recordings lack physical optode positions. This derivative (
 - `paper_placements.tsv` (T7p schema): one row per stated position: optode labels (kind label, role source/detector, `assigned_to` the deposit optode), channel coordinates (kind coordinate, role channel, values as printed) and probe anchors (role probe-region: where the probe sits, not an optode position).
 - `paper_channels.tsv`: 28 paper channels with their deposit source/detector and label; their positions are rows of `paper_placements.tsv` (column `placement_row`): kind coordinate (coordinates as printed) or kind label (the channel at the template position of the single 10-05 label the paper gives it). These are positions of **channels**, not optodes, copied as printed ({'n/a': 28}), registered as the paper states: "n/a" (28). They are not converted, not projected onto the scalp and not used to place optodes.
 
+## Positions from the source files (`source_montage.tsv`)
+
+This table was added by NEMAR on 2026-12-28. It holds the montage stored in the MATLAB files of the source: labels and positions of the 10 sources, 10 detectors and 28 channels, the same in all 87 recordings.
+
+- The positions are flat, two-dimensional positions in a 10-5 head scheme. The source states no unit or coordinate system, and there are no landmarks. They were not measured on the participants.
+- The source files do not name the source and detector of a channel. NEMAR derived these pairs: exactly 28 source-detector pairs are direct neighbours, and each channel lies at the midpoint of one of them.
+- Do not use the positions to calculate source-detector distances.
+- The SNIRF files and optode tables are unchanged. Their source and detector numbers still count channels, not physical optodes.
+
 ## Numbering
 
 - Tie between the paper's optode/channel numbers and the deposit's S/D indices: **explicit_in_deposit** (evidence file), counts agree with the deposit: True.
@@ -23,7 +32,7 @@ The converted SNIRF recordings lack physical optode positions. This derivative (
 - Tier T7p (heuristic): positions are template positions of 10-10/10-5 labels stated in the papers, not measured.
 - Transform: none. Label rows are the standard_1005 template positions of the stated labels; coordinate rows are as printed.
 - Left/right: each label row lies on the side of its stated label; coordinate rows keep the sign printed in the paper.
-- This README was rewritten by geomd0_v44 (README only). Every other file is byte-identical to the geomd0_v35 tree with manifest `777aae54147319beed2b9ac9580d12355d35ae1ec58b652b31ecb543b5ce3010`.
+- This README was rewritten by geomd0_v44, and NEMAR later added the section on `source_montage.tsv`, that table with its JSON file, and an entry in `dataset_description.json`. Every other file is byte-identical to the geomd0_v35 tree with manifest `777aae54147319beed2b9ac9580d12355d35ae1ec58b652b31ecb543b5ce3010`.
 
 ## Space
 

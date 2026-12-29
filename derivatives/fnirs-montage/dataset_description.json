@@ -8,6 +8,10 @@
       "Version": "geomd0_v35",
       "Description": "Positions read from the dataset's papers in the paper round (evidence rows with quotes or figure readings); 10-05 labels at standard_1005 template positions; channel coordinates as printed. T7p, heuristic. Raw files unchanged.",
       "CodeManifestSHA256": "4a52d7dc58e6a7649e6d8243dd3b9d4033a656c96c5c6fbe7dcee7e9ab1995f8"
+    },
+    {
+      "Name": "NEMAR curation",
+      "Description": "source_montage.tsv: labels and flat 10-5 scheme positions copied from the MATLAB files of the source (no unit, not measured on the participants); source-detector pairs derived from the positions."
     }
   ],
   "DatasetLinks": {

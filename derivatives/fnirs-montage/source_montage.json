@@ -1,0 +1,28 @@
+{
+  "type": {
+    "Description": "What the row describes",
+    "Levels": {
+      "source": "Light source",
+      "detector": "Light detector",
+      "channel": "Channel, placed between its source and detector"
+    }
+  },
+  "label": {
+    "Description": "Label in the 10-5 system, as in the source MATLAB files (fNIRS.montage), in the spelling of the paper"
+  },
+  "channel": {
+    "Description": "Name of the channel in the channels.tsv files of this dataset, without the wavelength; n/a for sources and detectors"
+  },
+  "source": {
+    "Description": "Label of the source of this channel. Derived by NEMAR, because the source files do not name the pairs: exactly 28 source-detector pairs are direct neighbours, and each of the 28 channels lies at the midpoint of one of them"
+  },
+  "detector": {
+    "Description": "Label of the detector of this channel. Derived by NEMAR in the same way"
+  },
+  "x": {
+    "Description": "Position from left (negative) to right (positive) in a flat 10-5 head scheme, Cz at 0. No unit is stated. Not measured on the participants"
+  },
+  "y": {
+    "Description": "Position from back (negative) to front (positive) in the same scheme, Cz at 0. No unit is stated. Not measured on the participants"
+  }
+}

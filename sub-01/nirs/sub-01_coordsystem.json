@@ -1,5 +1,5 @@
 {
   "NIRSCoordinateSystem": "Other",
   "NIRSCoordinateUnits": "n/a",
-  "NIRSCoordinateSystemDescription": "Physical optode positions were not mapped to the numbered channel pairs. Coordinates are unavailable."
+  "NIRSCoordinateSystemDescription": "The source files hold flat, two-dimensional positions of a 10-5 head scheme, without a unit and not measured on the participants. They are listed in derivatives/fnirs-montage/source_montage.tsv and are not included here. The numbered pairs in optodes.tsv count channels, not physical optodes."
 }
