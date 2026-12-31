@@ -30,5 +30,6 @@
   "Version": "1.0.24",
   "EthicsApprovals": [
     "the study was approved by the Ethics Committee of the Institute of Clinical Psychology and Social Work, Pirogov Russian National Research Medical University (protocol No. 28 dated 23 October 2024). All subjects signed the informed consent to take part in the study."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000810"
 }
