@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Dataset of NIRS+EEG recordings from healthy subjects performing hand movements and receiving tactile stimulation with mirror (fNIRS subset)",
-  "description": "This dataset provides 87 continuous fNIRS recordings from 29 of 30 healthy participants in a mirror feedback study, converted to BIDS-NIRS from the source MATLAB release. Participants performed bimanual hand movements, single-hand movements with mirror feedback, and received tactile stimulation with mirror feedback. Light intensities at 760 and 850 nm were recorded with a 28-channel cap, and event tables mark movement and stimulation onsets.",
-  "methods_description": "fNIRS was recorded with a CortiVision Photon Cap C20 (28 optical channels, two wavelengths: 760 and 850 nm), with upstream linear interpolation to about 5 Hz. Each participant completed three tasks: bimanual movement without a mirror, single-hand movement with mirror feedback, and tactile stimulation with mirror feedback. Event markers were derived from video frames. EEG (21 channels, 250 Hz) and accelerometer data were recorded simultaneously but were not converted for this subset.",
+  "description": "A BIDS-NIRS derivative containing 87 continuous fNIRS recordings from 29 of 30 healthy participants in a mirror visual feedback study. Participants performed bimanual hand movements, single-hand movements with mirror feedback, and received tactile stimulation with mirror feedback. Light intensities at 760 and 850 nm were recorded with a 28-channel cap, and event markers for movement and stimulation are provided. Simultaneously recorded EEG and accelerometer data exist in the source release but were not converted here.",
+  "methods_description": "fNIRS was recorded with a CortiVision Photon Cap C20 (28 optical channels, two wavelengths, 760 and 850 nm), with upstream linear interpolation to about 5 Hz. Three tasks were performed: bimanual movement without a mirror, single-hand movement with mirror feedback, and tactile stimulation with mirror feedback. Event markers were derived from video frame annotation. MATLAB intensity arrays and motion markers were converted to SNIRF/BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,17 +16,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "mirror feedback"
-    },
-    {
-      "term": "mirror therapy"
-    },
-    {
-      "term": "rehabilitation"
+      "term": "mirror visual feedback"
     },
     {
       "term": "hand movement"
@@ -35,13 +25,23 @@
       "term": "tactile stimulation"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Healthy Volunteers",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D064368"
+    },
+    {
+      "term": "mirror therapy"
+    },
+    {
+      "term": "EEG"
     },
     {
       "term": "healthy participants"
-    },
-    {
-      "term": "EEG-fNIRS"
     }
   ],
   "related_identifiers": [
@@ -58,7 +58,7 @@
     {
       "identifier": "10.24075/brsmu.2025.052",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.35179861.v1",
@@ -72,7 +72,7 @@
     "nirs"
   ],
   "sizes": [
-    "1018 MB (267 files)"
+    "69.96 MB (88 files)"
   ],
   "formats": [
     ".html",
@@ -85,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b53ded78a2034c2f9cfa47de78b0d15b3ab04c560ba5ab071ee438219b4996b1"
+  "source_hash": "2fe104c86a002c55006930bb3ae86a7a2287a81e9a155a56f3915d55bbdca4bb"
 }
